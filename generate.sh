@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
-echo "Spoustim generovani webu bankovnibonusy.cz (data.json + referrals.json + CRO/SEO 2026)..."
+echo "Spoustim generovani webu bankovnibonusy.cz (data.json + referrals.json)..."
 
 if ! command -v python3 &> /dev/null; then
   echo "Chyba: python3 neni nainstalovan."
@@ -38,37 +38,22 @@ guides = data.get("guides", [])
 faqs = data.get("faqs", [])
 expired = data.get("expiredCampaigns", [])
 history = data.get("bonusHistory", {})
-last_updated = data.get("lastUpdated", "29. 10. 2026")
+last_updated = data.get("lastUpdated", "15. 10. 2026")
 total_bonus = data.get("totalPossibleBonus", "26 200 Kč")
 
 def render_logo(b):
     if b.get("imageWebp") and b.get("imagePng"):
-        return f"""<picture class="bank-logo-pic">
+        return f'''<picture class="bank-logo-pic">
           <source srcset="{b['imageWebp']}" type="image/webp">
           <img src="{b['imagePng']}" alt="{b['name']}" class="bank-logo" width="56" height="56" loading="lazy">
-        </picture>"""
+        </picture>'''
     short = b["name"].split(" ")[0]
     return f'<div class="bank-logo-fallback" style="background:{b["brandColor"]};color:{b["brandTextColor"]};">{short}</div>'
 
-def render_promo_box(b):
-    code = b.get("promoCode", "")
-    if not code:
-        return ""
-    return f"""<div class="promo-copy-box" data-promo="{code}" data-bank="{b['name']}" title="Kliknutím zkopírujete promo kód">
-        <span class="promo-copy-text">Promo kód: <code>{code}</code></span>
-        <button type="button" class="promo-copy-btn">📋 Kopírovat kód</button>
-      </div>"""
-
 def render_bank_card(b):
     reqs = "".join([f"<li>{r}</li>" for r in b.get("requirements", [])])
-    badge_html = f'<div class="card-badge {b.get("badgeClass", "badge-fast")}">{b["badge"]}</div>' if b.get("badge") else ""
-    promo_html = render_promo_box(b)
-    filter_tags = b.get("filterTags", "all")
-    promo_attrs = f'data-promo="{b["promoCode"]}" data-bank="{b["name"]}"' if b.get("promoCode") else ""
-    cta_label = f"Zkopírovat kód & Získat bonus" if b.get("promoCode") else "Získat bonus"
-
-    return f"""<article class="bank-card" data-tags="{filter_tags}">
-      {badge_html}
+    promo_html = f'<div class="promo-code-badge">Kód do žádosti: {b["promoCode"]}</div>' if b.get("promoCode") else ""
+    return f'''<article class="bank-card">
       <div class="card-header">
         {render_logo(b)}
         <div>
@@ -89,15 +74,15 @@ def render_bank_card(b):
       <div class="conditions-title">Podmínky pro získání</div>
       <ul class="req-list">{reqs}</ul>
       {promo_html}
-      <div class="card-actions" style="margin-top:auto;padding-top:10px;">
-        <a href="{b["affiliateUrl"]}" target="_blank" rel="noopener" class="btn btn-primary" {promo_attrs}>{cta_label}</a>
+      <div class="card-actions" style="margin-top:auto;padding-top:14px;">
+        <a href="{b["affiliateUrl"]}" target="_blank" rel="noopener" class="btn btn-primary">Získat bonus</a>
         <a href="/banky/{b["slugBank"]}" class="btn btn-secondary">Podrobnosti</a>
       </div>
       <div class="card-links">
         <a href="{b["termsUrl"]}" target="_blank" rel="noopener">Oficiální podmínky banky</a>
         <a href="/banky/{b["slugBank"]}">Postup krok za krokem</a>
       </div>
-    </article>"""
+    </article>'''
 
 def render_bonus_chart(history_data):
     periods = history_data.get("periods", [])
@@ -168,7 +153,7 @@ def render_bonus_chart(history_data):
             f'</button>'
         )
 
-    chart_js = """
+    chart_js = '''
     <script>
     (function() {
       const buttons = document.querySelectorAll('[data-toggle-series]');
@@ -204,9 +189,9 @@ def render_bonus_chart(history_data):
       });
     })();
     </script>
-    """
+    '''
 
-    return f"""
+    return f'''
     <div class="chart-card">
       <div class="chart-legend" aria-label="Filtr bank v grafu">
         {"".join(legend_buttons)}
@@ -225,56 +210,16 @@ def render_bonus_chart(history_data):
       </div>
     </div>
     {chart_js}
-    """
+    '''
 
-def wrap_layout(title, description, canonical_path, active_nav, body_html, schema_json="", body_class="", sticky_cta_html=""):
+def wrap_layout(title, description, canonical_path, active_nav, body_html, schema_json=""):
     nav_home = 'class="active"' if active_nav == "home" else ""
     nav_blog = 'class="active"' if active_nav == "blog" else ""
     nav_exp = 'class="active"' if active_nav == "exp" else ""
     schema_tag = f'<script type="application/ld+json">{schema_json}</script>' if schema_json else ""
     canonical_url = f"https://bankovnibonusy.cz{canonical_path}"
-    body_attr = f' class="{body_class}"' if body_class else ""
 
-    global_js = """
-  <div id="copy-toast" class="copy-toast" role="status" aria-live="polite"></div>
-  <script>
-  (function() {
-    function copyPromo(code, bankName) {
-      if (!code || !navigator.clipboard) return;
-      navigator.clipboard.writeText(code).then(function() {
-        var toast = document.getElementById('copy-toast');
-        if (toast) {
-          toast.innerHTML = '✅ Promo kód <strong>' + code + '</strong> zkopírován do schránky! Vložte jej v žádosti u ' + bankName + '.';
-          toast.classList.add('show');
-          setTimeout(function() { toast.classList.remove('show'); }, 4200);
-        }
-      }).catch(function() {});
-    }
-
-    document.querySelectorAll('[data-promo]').forEach(function(el) {
-      el.addEventListener('click', function() {
-        copyPromo(el.getAttribute('data-promo'), el.getAttribute('data-bank') || 'banky');
-      });
-    });
-
-    var filterBtns = document.querySelectorAll('[data-filter]');
-    if (filterBtns.length > 0) {
-      filterBtns.forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          filterBtns.forEach(function(b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          var tag = btn.getAttribute('data-filter');
-          document.querySelectorAll('.bank-card[data-tags]').forEach(function(card) {
-            var tags = (card.getAttribute('data-tags') || '').split(' ');
-            card.style.display = (tag === 'all' || tags.indexOf(tag) !== -1) ? 'flex' : 'none';
-          });
-        });
-      });
-    }
-  })();
-  </script>"""
-
-    return f"""<!DOCTYPE html>
+    return f'''<!DOCTYPE html>
 <html lang="cs">
 <head>
   <meta charset="UTF-8">
@@ -290,7 +235,7 @@ def wrap_layout(title, description, canonical_path, active_nav, body_html, schem
   <link rel="stylesheet" href="/style.css">
   {schema_tag}
 </head>
-<body{body_attr}>
+<body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="logo">Bankovní<span>Bonusy.cz</span></a>
@@ -319,19 +264,17 @@ def wrap_layout(title, description, canonical_path, active_nav, body_html, schem
       </div>
     </div>
   </footer>
-  {sticky_cta_html}
-  {global_js}
 </body>
-</html>"""
+</html>'''
 
 # 1. Generování index.html
 cards_html = "".join([render_bank_card(b) for b in campaigns])
 chart_html = render_bonus_chart(history)
 
-faq_html = "".join([f"""<div class="faq-item">
+faq_html = "".join([f'''<div class="faq-item">
   <h3>{q['question']}</h3>
   <p>{q['answer']}</p>
-</div>""" for q in faqs])
+</div>''' for q in faqs])
 
 faq_schema = json.dumps({
   "@context": "https://schema.org",
@@ -343,58 +286,15 @@ faq_schema = json.dumps({
   } for q in faqs]
 }, ensure_ascii=False)
 
-# Above-the-fold Quick Comparison Table on Homepage for Desktop & Mobile Skimmers
-quick_rows = []
-for b in campaigns:
-    p_attr = f'data-promo="{b["promoCode"]}" data-bank="{b["name"]}"' if b.get("promoCode") else ""
-    code_Info = f'Kód: <code>{b["promoCode"]}</code>' if b.get("promoCode") else "Přes akční odkaz"
-    quick_rows.append(f"""<tr>
-      <td><strong><a href="/banky/{b['slugBank']}">{b["name"]}</a></strong><br><small style="color:#6b7280;">{b["accountName"]}</small></td>
-      <td class="text-accent"><strong>{b["bonusText"]}</strong></td>
-      <td>{b["requirements"][-1]}</td>
-      <td>{code_Info}</td>
-      <td><a href="{b["affiliateUrl"]}" target="_blank" rel="noopener" class="btn btn-primary" style="padding:8px 14px;font-size:0.9rem;" {p_attr}>Získat bonus</a></td>
-    </tr>""")
-
-index_body = f"""
+index_body = f'''
 <section class="hero">
-  <span class="hero-meta">Aktualizováno {last_updated} • Ověřené akce a promo kódy</span>
-  <h1>Které banky dávají peníze za založení účtu v roce 2026? (Až {total_bonus})</h1>
-  <p>Kompletní srovnání 10 českých bank, které vyplácejí finanční odměnu za založení běžného účtu online přes BankID. Všechny uvedené účty mají založení i vedení za 0 Kč. Pro aktivaci bonusu klikněte na tlačítko u vybrané banky (promo kód se vám zkopíruje automaticky).</p>
+  <span class="hero-meta">Aktualizováno {last_updated}</span>
+  <h1>Srovnání bankovních bonusů za založení a doporučení účtu</h1>
+  <p>Přehled aktuálních finančních odměn u českých bank v celkové výši až {total_bonus}. Všechny uvedené účty mají založení i vedení zdarma. Pro aktivaci bonusu přejděte na žádost přes tlačítko u vybrané banky.</p>
 </section>
-
-<div class="filter-bar" role="region" aria-label="Filtrování bankovních bonusů">
-  <button type="button" class="filter-btn active" data-filter="all">Všechny bonusy ({len(campaigns)})</button>
-  <button type="button" class="filter-btn" data-filter="fast">⚡ Rychlé peníze & snadné podmínky (5)</button>
-  <button type="button" class="filter-btn" data-filter="no-income">✅ Bez zasílání výplaty (8)</button>
-  <button type="button" class="filter-btn" data-filter="top-bonus">💰 Nejvyšší odměny 3 000 – 6 000 Kč (6)</button>
-</div>
 
 <section aria-label="Aktuální bankovní bonusy">
   <div class="cards-grid">{cards_html}</div>
-</section>
-
-<section aria-label="Rychlá srovnávací tabulka bankovních bonusů">
-  <div class="section-header">
-    <h2>Rychlé srovnání: U jaké banky dostanu peníze za založení účtu?</h2>
-    <p>Přehledná tabulka všech aktivních odměn, požadavků na platby kartou a nutných promo kódů pro rok 2026.</p>
-  </div>
-  <div class="table-wrapper">
-    <table class="comparison-table">
-      <thead>
-        <tr>
-          <th>Banka a účet</th>
-          <th>Výše bonusu</th>
-          <th>Hlavní podmínka</th>
-          <th>Aktivace / Kód</th>
-          <th>Akce</th>
-        </tr>
-      </thead>
-      <tbody>
-        {"".join(quick_rows)}
-      </tbody>
-    </table>
-  </div>
 </section>
 
 <section aria-label="Vývoj bankovních bonusů v čase">
@@ -407,105 +307,41 @@ index_body = f"""
 
 <section class="faq-section">
   <div class="section-header">
-    <h2>Často kladené dotazy (FAQ)</h2>
+    <h2>Často kladené dotazy</h2>
   </div>
   {faq_html}
 </section>
-"""
+'''
 
 with open("index.html", "w", encoding="utf-8") as f:
     f.write(wrap_layout(
-        f"Které banky dávají peníze za založení účtu 2026? [Přehled až {total_bonus} ihned]",
-        "Srovnání 10 bank, které vyplácejí peníze zdarma za založení účtu online (2026). Získejte 500 Kč až 6 000 Kč bez poplatků a bez změny výplaty. Funkční promo kódy uvnitř.",
+        f"Bankovní Bonusy 2026 | Srovnání odměn za založení účtu (až {total_bonus})",
+        "Přehledné srovnání bankovních bonusů za založení běžného účtu v ČR. Získejte odměnu u Air Bank, Raiffeisenbank, České spořitelny, mBank, KB či ČSOB.",
         "/", "home", index_body, faq_schema
     ))
 
 # 2. Generování detailů bank (/banky/*.html) a recenzí (/blog/banka-*.html)
-# Top 4 sidebar links always point to your 4 direct MGM money-makers
 top_sidebar_links = "".join([
     f'<li><a href="/banky/{x["slugBank"]}"><strong>{x["name"]}</strong> – {x["bonusText"]}</a></li>'
     for x in campaigns[:4]
 ])
 
-# Quick Picks banner injected above the fold into every blog guide
-quick_picks_html = f"""<div class="quick-picks-banner">
-  <span class="quick-picks-title">⚡ Rychlá volba: 4 nejjednodušší bonusy bez zasílání výplaty (8 700 Kč celkem)</span>
-  <div class="quick-picks-grid">
-    <div class="quick-pick-item">
-      <strong>1. Raiffeisenbank</strong>
-      <span class="qp-bonus">Až 6 000 Kč (nebo 3 000 Kč hotově)</span>
-      <small style="color:#4b5563;">10 plateb kartou/měs. • 0 Kč příjem</small>
-      <a href="{campaigns[0]['affiliateUrl']}" target="_blank" rel="noopener" class="btn btn-primary" style="padding:8px 12px;font-size:0.86rem;margin-top:auto;">Aktivovat bonus →</a>
-    </div>
-    <div class="quick-pick-item">
-      <strong>2. Air Bank</strong>
-      <span class="qp-bonus">500 Kč (+ 300 Kč/měs. s O2)</span>
-      <small style="color:#4b5563;">5 plateb kartou • Nutná registrace čísla</small>
-      <a href="{campaigns[1]['affiliateUrl']}" target="_blank" rel="noopener" class="btn btn-primary" style="padding:8px 12px;font-size:0.86rem;margin-top:auto;">Registrovat číslo →</a>
-    </div>
-    <div class="quick-pick-item">
-      <strong>3. Česká spořitelna</strong>
-      <span class="qp-bonus">1 200 Kč (3× 400 Kč)</span>
-      <small style="color:#4b5563;">4 platby kartou/měs. • Kód RGN552X</small>
-      <a href="{campaigns[2]['affiliateUrl']}" target="_blank" rel="noopener" class="btn btn-primary" style="padding:8px 12px;font-size:0.86rem;margin-top:auto;" data-promo="{campaigns[2]['promoCode']}" data-bank="Česká spořitelna">Zkopírovat kód & Otevřít →</a>
-    </div>
-    <div class="quick-pick-item">
-      <strong>4. mBank</strong>
-      <span class="qp-bonus">1 000 Kč (10× 100 Kč)</span>
-      <small style="color:#4b5563;">10 plateb mobilem • Kód martinv9748</small>
-      <a href="{campaigns[3]['affiliateUrl']}" target="_blank" rel="noopener" class="btn btn-primary" style="padding:8px 12px;font-size:0.86rem;margin-top:auto;" data-promo="{campaigns[3]['promoCode']}" data-bank="mBank">Zkopírovat kód & Otevřít →</a>
-    </div>
-  </div>
-</div>"""
-
 for b in campaigns:
     reqs = "".join([f"<li>{r}</li>" for r in b["requirements"]])
     steps = "".join([f"<li>{s}</li>" for s in b["steps"]])
     ref_link = f'<p style="margin-top:8px;"><a href="{b["referralTermsUrl"]}" target="_blank" rel="noopener">Podmínky programu doporučení / dětských účtů</a></p>' if b.get("referralTermsUrl") else ""
-    promo_box = render_promo_box(b)
-    promo_attrs = f'data-promo="{b["promoCode"]}" data-bank="{b["name"]}"' if b.get("promoCode") else ""
-    cta_btn_text = f"Zkopírovat kód & Získat {b['bonusText']}" if b.get("promoCode") else f"Získat bonus u {b['name']}"
-
-    # Product + AggregateRating + FAQ JSON-LD Schema for rich snippets in Google SERP
-    bank_schema = json.dumps({
-      "@context": "https://schema.org",
-      "@type": "FinancialProduct",
-      "name": f"{b['name']} – {b['accountName']} s bonusem {b['bonusText']}",
-      "description": b.get("seoMeta", b["shortDescription"]),
-      "brand": {"@type": "Brand", "name": b["name"]},
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "CZK",
-        "description": f"Vedení účtu zdarma + uvítací bonus {b['bonusText']}"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": b.get("ratingValue", "4.8"),
-        "bestRating": "5",
-        "ratingCount": b.get("reviewCount", "120")
-      }
-    }, ensure_ascii=False)
-
-    sticky_cta = f"""<div class="sticky-mobile-cta">
-      <div>
-        <strong style="font-size:0.95rem;color:#0f2942;display:block;">{b["name"]}</strong>
-        <span style="font-size:0.85rem;color:#166534;font-weight:700;">Bonus {b["bonusText"]}</span>
-      </div>
-      <a href="{b["affiliateUrl"]}" target="_blank" rel="noopener" class="btn btn-primary" style="flex:0 1 auto;padding:10px 16px;font-size:0.9rem;" {promo_attrs}>{cta_btn_text}</a>
-    </div>"""
+    promo_detail = f'<p style="margin-top:6px;"><strong>Promo kód do žádosti:</strong> <code>{b["promoCode"]}</code></p>' if b.get("promoCode") else ""
 
     for page_type in ["bank", "blog"]:
         is_blog = (page_type == "blog")
-        # CRITICAL CANNIBALIZATION FIX: Both /banky/X.html and /blog/banka-X.html canonicalize to /banky/X.html
-        canonical_slug = f"/banky/{b['slugBank']}"
+        slug = f"/blog/{b['slugBlog']}" if is_blog else f"/banky/{b['slugBank']}"
         file_path = os.path.join("blog", b["slugBlog"]) if is_blog else os.path.join("banky", b["slugBank"])
-        h1_title = b["blogTitle"] if is_blog else b.get("seoTitle", f"{b['name']} – Bonus {b['bonusText']}")
+        h1_title = b["blogTitle"] if is_blog else f"{b['name']} – Bonus {b['bonusText']}"
         page_title = f"{h1_title} | Bankovní Bonusy"
-        meta_desc = b.get("seoMeta", b["blogPerex"] if is_blog else b["shortDescription"])
+        meta_desc = b["blogPerex"] if is_blog else b["shortDescription"]
         breadcrumb_parent = '<a href="/blog/">Návody a články</a>' if is_blog else '<a href="/">Přehled bonusů</a>'
 
-        detail_body = f"""
+        detail_body = f'''
         <nav class="breadcrumbs">
           <a href="/">Domů</a> / 
           {breadcrumb_parent} / 
@@ -515,18 +351,18 @@ for b in campaigns:
           <div class="detail-header">
             {render_logo(b)}
             <div>
-              <span class="hero-meta" style="margin-bottom:4px;">Platnost akce: {b["validUntil"]} • Hodnocení {b.get("ratingValue", "4.8")}/5 ★</span>
+              <span class="hero-meta" style="margin-bottom:4px;">Platnost akce: {b["validUntil"]}</span>
               <h1>{h1_title}</h1>
             </div>
           </div>
           <div class="detail-cta-bar">
-            <div style="flex:1;min-width:260px;">
-              <strong style="font-size:1.2rem;color:#166534;">Výše bonusu: {b["bonusText"]} (vedení účtu za 0 Kč)</strong>
-              <p style="color:#4b5563;margin-top:4px;">Pro aktivaci odměny otevřete žádost přes akční tlačítko. {("Promo kód se při kliknutí automaticky zkopíruje do schránky." if b.get("promoCode") else "")}</p>
-              <div style="margin-top:10px;max-width:360px;">{promo_box}</div>
+            <div>
+              <strong style="font-size:1.15rem;color:#111827;">Výše bonusu: {b["bonusText"]}</strong>
+              <p style="color:#4b5563;margin-top:4px;">Pro aktivaci odměny otevřete žádost přes akční tlačítko vpravo.</p>
+              {promo_detail}
             </div>
             <div class="cta-buttons">
-              <a href="{b["affiliateUrl"]}" target="_blank" rel="noopener" class="btn btn-primary" {promo_attrs}>{cta_btn_text}</a>
+              <a href="{b["affiliateUrl"]}" target="_blank" rel="noopener" class="btn btn-primary">Získat bonus u {b["name"]}</a>
               <a href="{b["termsUrl"]}" target="_blank" rel="noopener" class="btn btn-secondary">Oficiální podmínky (PDF/Web)</a>
             </div>
           </div>
@@ -534,38 +370,33 @@ for b in campaigns:
 
         <div class="detail-grid">
           <article class="detail-main">
-            <h2>Podrobné informace a hodnocení nabídky ({last_updated})</h2>
+            <h2>Podrobné informace a hodnocení nabídky</h2>
             <p>{b["shortDescription"]}</p>
             {b["blogContent"]}
             <h2>Postup krok za krokem: Jak získat bonus</h2>
             <ol>{steps}</ol>
             <div class="internal-callout">
-              <strong>Tip pro maximální výdělek:</strong> Přečtěte si také náš přehled <a href="/blog/penize-za-zalozeni-uctu-ihned-bez-vkladu.html">Které banky vyplácejí peníze ihned a bez vkladu</a> nebo <a href="/blog/jak-ziskat-bonus.html">Jak zkombinovat bankovní bonusy na maximum (až {total_bonus})</a>.
+              <strong>Související návod:</strong> Přečtěte si také náš přehled <a href="/blog/jak-ziskat-bonus.html">Jak zkombinovat bankovní bonusy na maximum</a> nebo článek <a href="/blog/bankovni-bonusy-za-doporuceni-mgm.html">Jak fungují programy doporučení</a>.
             </div>
           </article>
           <aside class="detail-sidebar">
             <div class="sidebar-box">
               <h3>Základní podmínky</h3>
               <ul class="req-list">{reqs}</ul>
-              {promo_box}
               <hr style="margin:20px 0;border:0;border-top:1px solid #e5e7eb;">
               <p style="font-size:0.95rem;color:#374151;"><strong>Doplňkové akce:</strong><br>{b["specialBonus"]}</p>
               <p style="margin-top:12px;"><a href="{b["termsUrl"]}" target="_blank" rel="noopener">Oficiální podmínky akce</a></p>
               {ref_link}
-              <a href="{b["affiliateUrl"]}" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;margin-top:18px;" {promo_attrs}>{cta_btn_text}</a>
+              <a href="{b["affiliateUrl"]}" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;margin-top:18px;">Získat bonus u {b["name"]}</a>
               <hr style="margin:24px 0;border:0;border-top:1px solid #e5e7eb;">
-              <h3>Nejrychlejší bonusy bez výplaty</h3>
+              <h3>Další vybrané bonusy</h3>
               <ul class="req-list" style="margin-bottom:0;">{top_sidebar_links}</ul>
             </div>
           </aside>
         </div>
-        """
+        '''
         with open(file_path, "w", encoding="utf-8") as f:
-            f.write(wrap_layout(
-                page_title, meta_desc, canonical_slug,
-                "blog" if is_blog else "home", detail_body,
-                bank_schema, "has-sticky-cta", sticky_cta
-            ))
+            f.write(wrap_layout(page_title, meta_desc, slug, "blog" if is_blog else "home", detail_body))
 
 # 3. Generování tematických průvodců (/blog/*.html)
 for g in guides:
@@ -574,7 +405,7 @@ for g in guides:
     related_guides = "".join([
         f'<li><a href="/blog/{rg["slug"]}">{rg["title"]}</a></li>'
         for rg in guides if rg["slug"] != g["slug"]
-    ][:6])
+    ][:5])
 
     article_schema = json.dumps({
       "@context": "https://schema.org",
@@ -582,28 +413,27 @@ for g in guides:
       "headline": g["title"],
       "description": g["metaDescription"],
       "datePublished": "2026-10-15",
-      "dateModified": "2026-10-29",
+      "dateModified": "2026-10-15",
       "author": {"@type": "Organization", "name": "BankovníBonusy.cz"}
     }, ensure_ascii=False)
 
-    guide_body = f"""
+    guide_body = f'''
     <nav class="breadcrumbs"><a href="/">Domů</a> / <a href="/blog/">Návody a články</a> / <span>{g["category"]}</span></nav>
     <div class="detail-grid">
       <article class="detail-main">
         <div class="blog-card-meta">
-          <span>{g["category"]} • Aktualizováno {last_updated}</span>
+          <span>{g["category"]}</span>
           <span>{g["readingTime"]}</span>
         </div>
         <h1 style="font-size:2rem;color:#0f2942;line-height:1.25;margin-bottom:16px;">{g["title"]}</h1>
         <p style="font-size:1.15rem;color:#374151;margin-bottom:24px;">{g["perex"]}</p>
-        {quick_picks_html}
         <div class="bonus-box" style="margin-bottom:28px;">
           <span class="bonus-label" style="display:block;margin-bottom:6px;">Hlavní body článku</span>
           <ul class="req-list" style="margin-bottom:0;">{takeaways}</ul>
         </div>
         {g["content"]}
         <hr style="margin:32px 0;border:0;border-top:1px solid #e5e7eb;">
-        <h3>Další praktické návody a srovnání</h3>
+        <h3>Další praktické návody</h3>
         <ul>{related_guides}</ul>
       </article>
       <aside class="detail-sidebar">
@@ -611,56 +441,56 @@ for g in guides:
           <h3>Nejvyšší bankovní bonusy</h3>
           <p style="font-size:0.95rem;color:#4b5563;margin-bottom:16px;">Aktuálně nejvýhodnější odměny za založení a doporučení účtu:</p>
           <ul class="req-list">{top_sidebar_links}</ul>
-          <a href="/" class="btn btn-primary" style="width:100%;margin-top:8px;">Zobrazit přehled všech 10 bank</a>
+          <a href="/" class="btn btn-primary" style="width:100%;margin-top:8px;">Zobrazit přehled bonusů</a>
         </div>
       </aside>
     </div>
-    """
+    '''
     with open(file_path, "w", encoding="utf-8") as f:
         f.write(wrap_layout(f"{g['title']} | Bankovní Bonusy", g["metaDescription"], f"/blog/{g['slug']}", "blog", guide_body, article_schema))
 
 # 4. Generování /blog/index.html
-guides_cards = "".join([f"""<article class="blog-card">
+guides_cards = "".join([f'''<article class="blog-card">
   <div class="blog-card-meta"><span>{g["category"]}</span><span>{g["readingTime"]}</span></div>
   <h3><a href="/blog/{g["slug"]}">{g["title"]}</a></h3>
   <p class="card-desc">{g["perex"]}</p>
   <a href="/blog/{g["slug"]}" class="btn btn-secondary">Přečíst článek</a>
-</article>""" for g in guides])
+</article>''' for g in guides])
 
-bank_blog_cards = "".join([f"""<article class="blog-card">
+bank_blog_cards = "".join([f'''<article class="blog-card">
   <div class="blog-card-meta"><span>{b["name"]}</span><strong>Odměna {b["bonusText"]}</strong></div>
-  <h3><a href="/banky/{b["slugBank"]}">{b["blogTitle"]}</a></h3>
+  <h3><a href="/blog/{b["slugBlog"]}">{b["blogTitle"]}</a></h3>
   <p class="card-desc">{b["blogPerex"]}</p>
   <div class="card-actions">
-    <a href="/banky/{b["slugBank"]}" class="btn btn-secondary">Přečíst recenzi</a>
-    <a href="{b["affiliateUrl"]}" target="_blank" rel="noopener" class="btn btn-primary">Získat bonus</a>
+    <a href="/blog/{b["slugBlog"]}" class="btn btn-secondary">Přečíst recenzi</a>
+    <a href="{b["termsUrl"]}" target="_blank" rel="noopener" class="btn btn-secondary">Podmínky</a>
   </div>
-</article>""" for b in campaigns])
+</article>''' for b in campaigns])
 
-blog_index_body = f"""
+blog_index_body = f'''
 <nav class="breadcrumbs"><a href="/">Domů</a> / <span>Návody a články</span></nav>
 <section class="hero" style="padding-top:16px;">
-  <h1>Návody, strategie a podrobné recenze bankovních bonusů (2026)</h1>
-  <p>Praktické informace o tom, které banky vyplácejí peníze ihned bez vkladu, jak splnit podmínky obratu a plateb kartou a jak fungují programy doporučení.</p>
+  <h1>Návody, strategie a podrobné recenze bankovních bonusů</h1>
+  <p>Praktické informace o tom, jak splnit podmínky obratu a plateb kartou, jak fungují programy doporučení a které účty jsou zcela bez poplatků.</p>
 </section>
 <div class="section-header">
-  <h2>Tematické návody a tipy ({len(guides)} článků)</h2>
+  <h2>Tematické návody a tipy</h2>
 </div>
 <div class="cards-grid">{guides_cards}</div>
 <div class="section-header">
   <h2>Podrobné rozbory jednotlivých bank</h2>
 </div>
 <div class="cards-grid">{bank_blog_cards}</div>
-"""
+'''
 with open("blog/index.html", "w", encoding="utf-8") as f:
     f.write(wrap_layout(
-        "Návody a články: Jak získat peníze za založení účtu 2026 | Bankovní Bonusy",
-        "Praktický průvodce bankovními bonusy v ČR. Které banky dávají peníze ihned bez vkladu, jak fungují bonusy za doporučení, dětské, studentské a OSVČ účty.",
+        "Návody a články o bankovních bonusech | Bankovní Bonusy",
+        "Praktický průvodce bankovními bonusy v ČR. Jak získat odměnu za založení účtu, jak fungují bonusy za doporučení, dětské účty a OSVČ účty.",
         "/blog/", "blog", blog_index_body
     ))
 
 # 5. Generování /expirovane-kampane.html
-exp_items = "".join([f"""<div class="expired-item">
+exp_items = "".join([f'''<div class="expired-item">
   <div>
     <h3 style="font-size:1.15rem;color:#0f2942;margin-bottom:4px;">{e["name"]}</h3>
     <p style="color:#4b5563;font-size:0.98rem;">{e["note"]}</p>
@@ -669,9 +499,9 @@ exp_items = "".join([f"""<div class="expired-item">
     <strong style="font-size:1.2rem;color:#6b7280;">{e["bonusText"]}</strong><br>
     <span style="color:#6b7280;font-size:0.88rem;">Ukončeno: {e["ended"]}</span>
   </div>
-</div>""" for e in expired])
+</div>''' for e in expired])
 
-exp_body = f"""
+exp_body = f'''
 <nav class="breadcrumbs"><a href="/">Domů</a> / <span>Archiv ukončených akcí</span></nav>
 <section class="hero" style="padding-top:16px;">
   <h1>Archiv a vývoj bankovních bonusů v ČR (2019–2026)</h1>
@@ -686,7 +516,7 @@ exp_body = f"""
   </div>
   {exp_items}
 </section>
-"""
+'''
 with open("expirovane-kampane.html", "w", encoding="utf-8") as f:
     f.write(wrap_layout(
         "Archiv a historie bankovních bonusů v ČR (2019–2026) | Bankovní Bonusy",
@@ -694,7 +524,7 @@ with open("expirovane-kampane.html", "w", encoding="utf-8") as f:
         "/expirovane-kampane.html", "exp", exp_body
     ))
 
-# 6. Generování sitemap.xml (Only canonical URLs! Removes duplicate /blog/banka-*.html from sitemap to consolidate SEO authority)
+# 6. Generování sitemap.xml
 sitemap_urls = [
     ("https://bankovnibonusy.cz/", "1.0"),
     ("https://bankovnibonusy.cz/blog/", "0.9"),
@@ -703,15 +533,16 @@ sitemap_urls = [
 for g in guides:
     sitemap_urls.append((f"https://bankovnibonusy.cz/blog/{g['slug']}", "0.9"))
 for b in campaigns:
-    sitemap_urls.append((f"https://bankovnibonusy.cz/banky/{b['slugBank']}", "0.9"))
+    sitemap_urls.append((f"https://bankovnibonusy.cz/banky/{b['slugBank']}", "0.8"))
+    sitemap_urls.append((f"https://bankovnibonusy.cz/blog/{b['slugBlog']}", "0.8"))
 
 sitemap_xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for url, prio in sitemap_urls:
-    sitemap_xml += f"  <url><loc>{url}</loc><lastmod>2026-10-29</lastmod><priority>{prio}</priority></url>\n"
+    sitemap_xml += f"  <url><loc>{url}</loc><lastmod>2026-10-15</lastmod><priority>{prio}</priority></url>\n"
 sitemap_xml += "</urlset>\n"
 
 with open("sitemap.xml", "w", encoding="utf-8") as f:
     f.write(sitemap_xml)
 
-print("Generovani kompletniho webu (CRO + SEO 2026) uspesne dokonceno.")
+print("Generovani vcetne propisovani odkazu z referrals.json uspesne dokonceno.")
 EOF

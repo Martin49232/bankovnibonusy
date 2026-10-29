@@ -383,44 +383,5 @@
       </div>
     </div>
   </footer>
-  
-  
-  <div id="copy-toast" class="copy-toast" role="status" aria-live="polite"></div>
-  <script>
-  (function() {
-    function copyPromo(code, bankName) {
-      if (!code || !navigator.clipboard) return;
-      navigator.clipboard.writeText(code).then(function() {
-        var toast = document.getElementById('copy-toast');
-        if (toast) {
-          toast.innerHTML = '✅ Promo kód <strong>' + code + '</strong> zkopírován do schránky! Vložte jej v žádosti u ' + bankName + '.';
-          toast.classList.add('show');
-          setTimeout(function() { toast.classList.remove('show'); }, 4200);
-        }
-      }).catch(function() {});
-    }
-
-    document.querySelectorAll('[data-promo]').forEach(function(el) {
-      el.addEventListener('click', function() {
-        copyPromo(el.getAttribute('data-promo'), el.getAttribute('data-bank') || 'banky');
-      });
-    });
-
-    var filterBtns = document.querySelectorAll('[data-filter]');
-    if (filterBtns.length > 0) {
-      filterBtns.forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          filterBtns.forEach(function(b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          var tag = btn.getAttribute('data-filter');
-          document.querySelectorAll('.bank-card[data-tags]').forEach(function(card) {
-            var tags = (card.getAttribute('data-tags') || '').split(' ');
-            card.style.display = (tag === 'all' || tags.indexOf(tag) !== -1) ? 'flex' : 'none';
-          });
-        });
-      });
-    }
-  })();
-  </script>
 </body>
 </html>
