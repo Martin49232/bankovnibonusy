@@ -764,3 +764,202 @@ a:hover {
   font-size: 0.92rem;
   color: var(--text-muted);
 }
+
+
+/* === CRO & UX UPGRADES (2026) === */
+
+/* 1. High-CTR Card Badges */
+.card-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+  align-self: flex-start;
+  line-height: 1.2;
+}
+.card-badge.badge-fast {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+.card-badge.badge-top {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde68a;
+}
+
+/* 2. Interactive Filter Pills on Homepage */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 28px;
+}
+.filter-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+.filter-btn:hover {
+  border-color: var(--primary-accent);
+  color: var(--primary-accent);
+}
+.filter-btn.active {
+  background: var(--primary-accent);
+  border-color: var(--primary-accent);
+  color: #ffffff;
+}
+
+/* 3. 1-Click Promo Code Copy Box & Toast Notification */
+.promo-copy-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #eff6ff;
+  border: 1.5px dashed var(--primary-accent);
+  padding: 9px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+.promo-copy-box:hover {
+  background: #dbeafe;
+}
+.promo-copy-box:active {
+  transform: scale(0.99);
+}
+.promo-copy-text {
+  font-size: 0.92rem;
+  color: var(--primary);
+  font-weight: 600;
+}
+.promo-copy-text code {
+  background: #ffffff;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-weight: 700;
+  color: var(--primary-accent);
+  border: 1px solid #bfdbfe;
+  margin-left: 4px;
+}
+.promo-copy-btn {
+  background: var(--primary-accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.promo-copy-btn:hover {
+  background: var(--primary-hover);
+}
+
+.copy-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: #166534;
+  color: #ffffff;
+  padding: 14px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.96rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  text-align: center;
+  max-width: 92vw;
+}
+.copy-toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* 4. Above-the-fold Top Picks Banner in Blog Posts */
+.quick-picks-banner {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin-bottom: 28px;
+}
+.quick-picks-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #166534;
+  margin-bottom: 12px;
+  display: block;
+}
+.quick-picks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+.quick-pick-item {
+  background: #ffffff;
+  border: 1px solid #dcfce7;
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.quick-pick-item strong {
+  color: var(--primary);
+  font-size: 0.98rem;
+}
+.quick-pick-item .qp-bonus {
+  color: #166534;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+/* 5. Sticky Mobile Bottom CTA Bar on Bank Pages */
+.sticky-mobile-cta {
+  display: none;
+}
+@media (max-width: 768px) {
+  .sticky-mobile-cta {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 12px 16px;
+    box-shadow: 0 -4px 16px rgba(17, 24, 39, 0.08);
+    z-index: 900;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  body.has-sticky-cta {
+    padding-bottom: 78px;
+  }
+}

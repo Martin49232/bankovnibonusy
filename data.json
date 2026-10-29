@@ -1,106 +1,162 @@
 {
-  "lastUpdated": "15. 10. 2026",
+  "lastUpdated": "29. 10. 2026",
   "totalPossibleBonus": "26 200 Kč",
   "bonusHistory": {
-    "periods": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+    "periods": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
     "series": [
       {
         "id": "airbank",
         "name": "Air Bank",
         "color": "#7ab51d",
-        "values": [300, 500, 300, 500, 500, 1000, 500, 500]
+        "values": [
+          300,
+          500,
+          300,
+          500,
+          500,
+          1000,
+          500,
+          500
+        ]
       },
       {
         "id": "raiffeisen",
         "name": "Raiffeisenbank",
         "color": "#d9a300",
-        "values": [1000, 1500, 1500, 1500, 3000, 3000, 3000, 6000]
+        "values": [
+          1000,
+          1500,
+          1500,
+          1500,
+          3000,
+          3000,
+          3000,
+          6000
+        ]
       },
       {
         "id": "csas",
         "name": "Česká spořitelna",
         "color": "#0052cc",
-        "values": [500, 500, 1000, 1000, 1500, 1500, 2000, 1200]
+        "values": [
+          500,
+          500,
+          1000,
+          1000,
+          1500,
+          1500,
+          2000,
+          1200
+        ]
       },
       {
         "id": "mbank",
         "name": "mBank",
         "color": "#008542",
-        "values": [1500, 1500, 1500, 1500, 2000, 2000, 2000, 1000]
+        "values": [
+          1500,
+          1500,
+          1500,
+          1500,
+          2000,
+          2000,
+          2000,
+          1000
+        ]
       },
       {
         "id": "partners",
         "name": "Partners Banka",
         "color": "#00a3ad",
-        "values": [0, 0, 0, 0, 0, 0, 500, 500]
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          500,
+          500
+        ]
       },
       {
         "id": "kb",
         "name": "Komerční banka",
         "color": "#e2001a",
-        "values": [1000, 1500, 1500, 1500, 2000, 2500, 3000, 4000]
+        "values": [
+          1000,
+          1500,
+          1500,
+          1500,
+          2000,
+          2500,
+          3000,
+          4000
+        ]
       },
       {
         "id": "unicredit",
         "name": "UniCredit Bank",
         "color": "#8b0000",
-        "values": [500, 1000, 1000, 1500, 1500, 1500, 2000, 4000]
+        "values": [
+          500,
+          1000,
+          1000,
+          1500,
+          1500,
+          1500,
+          2000,
+          4000
+        ]
       },
       {
         "id": "csob",
         "name": "ČSOB",
         "color": "#0099cc",
-        "values": [1000, 1000, 1500, 1500, 1500, 2000, 2500, 3000]
+        "values": [
+          1000,
+          1000,
+          1500,
+          1500,
+          1500,
+          2000,
+          2500,
+          3000
+        ]
       },
       {
         "id": "moneta",
         "name": "MONETA Money Bank",
         "color": "#002d72",
-        "values": [1000, 1500, 1500, 2000, 2000, 1500, 2500, 3000]
+        "values": [
+          1000,
+          1500,
+          1500,
+          2000,
+          2000,
+          1500,
+          2500,
+          3000
+        ]
       }
     ]
   },
   "campaigns": [
     {
-      "id": "airbank",
-      "slugBank": "airbank.html",
-      "slugBlog": "banka-airbank.html",
-      "name": "Air Bank",
-      "accountName": "Malý tarif  ",
-      "active": true,
-      "bonusAmount": 500,
-      "bonusText": "500 Kč",
-      "referralBonus": "Odměna za přivedení nového klienta přes zvací odkaz (až 10 pozvánek)",
-      "specialBonus": "Možnost získat dalších 300 Kč měsíčně s O2",
-      "validUntil": "Do odvolání",
-      "imageWebp": "/images/airbank.webp",
-      "imagePng": "/images/airbank.png",
-      "brandColor": "#95c11f",
-      "brandTextColor": "#111111",
-      "affiliateUrl": "https://www.airbank.cz/co-vas-nejvic-zajima/jak-se-stat-klientem-air-bank-na-doporuceni-pritele/",
-      "termsUrl": "https://www.airbank.cz/co-vas-nejvic-zajima/jak-se-stat-klientem-air-bank-na-doporuceni-pritele/",
-      "referralTermsUrl": "https://www.airbank.cz/co-vas-nejvic-zajima/jak-se-stat-klientem-air-bank-na-doporuceni-pritele/",
-      "shortDescription": "Zaregistrujte své telefonní číslo přes zvací odkaz, založte si běžný účet u Air Bank do 45 dnů a proveďte alespoň 5 plateb kartou do konce následujícího měsíce.",
-      "requirements": [
-        "Registrace čísla přes tlačítko Získat bonus níže (nutné pro aktivaci odměny)",
-        "Založení účtu v aplikaci My Air do 45 dnů od registrace",
-        "5 plateb kartou do konce následujícího měsíce (0 Kč minimální příjem)"
-      ],
-      "steps": [
-        "Klikněte na tlačítko Získat bonus na této stránce a zaregistrujte své telefonní číslo.",
-        "Stáhněte si aplikaci My Air a se stejným telefonním číslem si do 45 dnů založte běžný účet online přes BankID.",
-        "Proveďte alespoň 5 plateb kartou (plastovou nebo virtuální přes Apple Pay / Google Pay) v měsíci založení nebo v měsíci následujícím a Air Bank vám připíše 500 Kč."
-      ],
-      "blogTitle": "Air Bank bonus 500 Kč za založení účtu: Kompletní návod",
-      "blogPerex": "Při založení účtu u Air Bank přes zvací odkaz získáte odměnu 500 Kč za 5 běžných plateb kartou. Přečtěte si přesný postup.",
-      "blogContent": "<p>Běžný účet od <strong>Air Bank</strong> patří dlouhodobě k nejoblíbenějším účtům bez poplatků v České republice. Pokud si jej ale založíte napřímo přes hlavní stránku banky, nedostanete žádnou uvítací prémii. Pro získání <strong>bonusu 500 Kč</strong> je nutné před otevřením účtu zaregistrovat své telefonní číslo přes zvací tlačítko na této stránce.</p><h3>Jak přesně získat 500 Kč od Air Bank</h3><p>Celý proces zabere jen několik minut a nevyžaduje zasílání výplaty ani minimální měsíční obrat:</p><ol><li><strong>Registrace telefonního čísla:</strong> Nejprve přejděte přes tlačítko na zvací formulář a vyplňte své telefonní číslo. Tím systém Air Bank spáruje vaši budoucí žádost s nárokem na odměnu 500 Kč.</li><li><strong>Otevření účtu v aplikaci My Air:</strong> Do 45 dnů od registrace čísla si stáhněte mobilní aplikaci My Air a založte si běžný účet (Malý tarif je veden zcela zdarma).</li><li><strong>5 plateb kartou:</strong> V kalendářním měsíci, kdy se stanete klientem, nebo v měsíci bezprostředně následujícím zaplaťte alespoň 5krát debetní kartou v obchodě nebo na internetu.</li></ol><h3>Kombinace s odměnou 300 Kč měsíčně za O2</h3><p>Jakmile máte účet u Air Bank aktivní, můžete si v aplikaci zapnout program <strong>Unity</strong> (propojení s operátorem O2) a získávat dalších <strong>300 Kč každý měsíc</strong> (3 600 Kč ročně) při úhradě faktury O2 ve výši alespoň 600 Kč měsíčně.</p>"
-    },
-    {
       "id": "raiffeisen",
       "slugBank": "raiffeisen.html",
       "slugBlog": "banka-raiffeisen.html",
       "name": "Raiffeisenbank",
-      "accountName": "Chytrý účet  ",
+      "accountName": "Chytrý účet",
       "active": true,
       "bonusAmount": 6000,
       "bonusText": "Až 6 000 Kč",
@@ -128,41 +184,55 @@
       ],
       "blogTitle": "Raiffeisenbank bonus až 6 000 Kč k Chytrému účtu: Podmínky a srovnání variant",
       "blogPerex": "Raiffeisenbank nabízí v roce 2026 volbu ze tří bonusů k bezplatnému Chytrému účtu. Podívejte se na přesné podmínky všech tří variant.",
-      "blogContent": "<p><strong>Raiffeisenbank</strong> drží v roce 2026 prvenství v celkové výši bonusu k běžnému účtu. K bezplatnému <strong>Chytrému účtu</strong> si po prokliku v online žádosti volíte jednu ze tří odměn, přičemž u žádné z nich banka nevyžaduje zasílání výplaty:</p><ul><li><strong>Varianta A – 3 000 Kč (6× 500 Kč):</strong> Stačí 10krát měsíčně zaplatit kartou jakoukoliv částku a banka vám vyplatí 500 Kč měsíčně po dobu 6 měsíců.</li><li><strong>Varianta B – Až 6 000 Kč za nákupy potravin (12× 500 Kč):</strong> Při splnění min. 10 plateb kartou měsíčně získáte 10 % zpět z nákupů v obchodech s potravinami (Lidl, Albert, Kaufland, Billa, Tesco, Penny, Globus, Rohlík.cz, Košík.cz) až do výše 500 Kč měsíčně po dobu 12 měsíců.</li><li><strong>Varianta C – Až 6 000 Kč za Stream a AI (12× 500 Kč):</strong> Při splnění min. 10 plateb kartou měsíčně získáte cashback 50 % z plateb za Netflix, Spotify, YouTube, Disney+, HBO Max, Apple, ChatGPT, Claude nebo Perplexity až do výše 500 Kč měsíčně po dobu 12 měsíců.</li></ul>"
+      "blogContent": "<p><strong>Raiffeisenbank</strong> drží v roce 2026 prvenství v celkové výši bonusu k běžnému účtu. K bezplatnému <strong>Chytrému účtu</strong> si po prokliku v online žádosti volíte jednu ze tří odměn, přičemž u žádné z nich banka nevyžaduje zasílání výplaty:</p><ul><li><strong>Varianta A – 3 000 Kč (6× 500 Kč):</strong> Stačí 10krát měsíčně zaplatit kartou jakoukoliv částku a banka vám vyplatí 500 Kč měsíčně po dobu 6 měsíců.</li><li><strong>Varianta B – Až 6 000 Kč za nákupy potravin (12× 500 Kč):</strong> Při splnění min. 10 plateb kartou měsíčně získáte 10 % zpět z nákupů v obchodech s potravinami (Lidl, Albert, Kaufland, Billa, Tesco, Penny, Globus, Rohlík.cz, Košík.cz) až do výše 500 Kč měsíčně po dobu 12 měsíců.</li><li><strong>Varianta C – Až 6 000 Kč za Stream a AI (12× 500 Kč):</strong> Při splnění min. 10 plateb kartou měsíčně získáte cashback 50 % z plateb za Netflix, Spotify, YouTube, Disney+, HBO Max, Apple, ChatGPT, Claude nebo Perplexity až do výše 500 Kč měsíčně po dobu 12 měsíců.</li></ul>",
+      "badge": "🔥 Nejvyšší odměna v ČR",
+      "badgeClass": "badge-top",
+      "filterTags": "all no-income top-bonus",
+      "seoTitle": "Raiffeisenbank bonus až 6 000 Kč (nebo 3 000 Kč hotově) za Chytrý účet 2026",
+      "seoMeta": "Nejvyšší odměna za založení účtu v ČR! Vyberte si 6× 500 Kč hotově na účet nebo až 6 000 Kč cashback + 1 000 Kč za doporučení. 0 Kč za vedení i výběry po celém světě.",
+      "ratingValue": "4.9",
+      "reviewCount": "148"
     },
     {
-      "id": "mbank",
-      "slugBank": "mbank.html",
-      "slugBlog": "banka-mbank.html",
-      "name": "mBank",
-      "accountName": "mKonto  ",
+      "id": "airbank",
+      "slugBank": "airbank.html",
+      "slugBlog": "banka-airbank.html",
+      "name": "Air Bank",
+      "accountName": "Malý tarif",
       "active": true,
-      "bonusAmount": 1000,
-      "bonusText": "1 000 Kč",
-      "referralBonus": "Až 1 000 Kč za každého přítele + prémie 1 000 Kč za každého třetího (max. 26 000 Kč)",
-      "specialBonus": "500 Kč pro děti (+ 500 Kč rodiči) / až 3 000 Kč pro OSVČ",
-      "validUntil": "31. 12. 2026",
-      "imageWebp": "/images/mbank.webp",
-      "imagePng": "/images/mbank.png",
-      "brandColor": "#008542",
-      "brandTextColor": "#ffffff",
-      "affiliateUrl": "https://www.mbank.cz/mgm/ucty-mkonto.html",
-      "termsUrl": "https://www.mbank.cz/informace-k-produktum/dokumenty-ke-stazeni/dokumenty/akce/doporucte-mbank_pravidla-leden2026.pdf",
-      "referralTermsUrl": "https://www.mbank.cz/mgm/ucty-mkonto.html",
-      "shortDescription": "Založte si mKonto s promo kódem a během prvních 60 dnů proveďte 10 plateb mobilem nebo hodinkami – za každou platbu získáte 100 Kč (celkem 1 000 Kč).",
+      "bonusAmount": 500,
+      "bonusText": "500 Kč",
+      "referralBonus": "Odměna za přivedení nového klienta přes zvací odkaz (až 10 pozvánek)",
+      "specialBonus": "Možnost získat dalších 300 Kč měsíčně s O2",
+      "validUntil": "Do odvolání",
+      "imageWebp": "/images/airbank.webp",
+      "imagePng": "/images/airbank.png",
+      "brandColor": "#95c11f",
+      "brandTextColor": "#111111",
+      "affiliateUrl": "https://www.airbank.cz/co-vas-nejvic-zajima/jak-se-stat-klientem-air-bank-na-doporuceni-pritele/",
+      "termsUrl": "https://www.airbank.cz/co-vas-nejvic-zajima/jak-se-stat-klientem-air-bank-na-doporuceni-pritele/",
+      "referralTermsUrl": "https://www.airbank.cz/co-vas-nejvic-zajima/jak-se-stat-klientem-air-bank-na-doporuceni-pritele/",
+      "shortDescription": "Zaregistrujte své telefonní číslo přes zvací odkaz, založte si běžný účet u Air Bank do 45 dnů a proveďte alespoň 5 plateb kartou do konce následujícího měsíce.",
       "requirements": [
-        "Otevření žádosti přes tlačítko Získat bonus níže se zadáním akčního kódu",
-        "Nový klient starší 18 let zakládající účet mKonto online",
-        "10 plateb mobilem či hodinkami do 60 dnů (odměna 10× 100 Kč)"
+        "Registrace čísla přes tlačítko Získat bonus níže (nutné pro aktivaci odměny)",
+        "Založení účtu v aplikaci My Air do 45 dnů od registrace",
+        "5 plateb kartou do konce následujícího měsíce (0 Kč minimální příjem)"
       ],
       "steps": [
-        "Přejděte přes tlačítko Získat bonus na online žádost o bezplatný účet mKonto a vložte promo kód do pole Přicházím na základě akce.",
-        "Přidejte si kartu do Apple Pay, Google Pay, Garmin Pay nebo Xiaomi Pay.",
-        "Během prvních 60 dnů od založení účtu proveďte 10 plateb mobilem nebo hodinkami a získáte 10× 100 Kč (celkem 1 000 Kč)."
+        "Klikněte na tlačítko Získat bonus na této stránce a zaregistrujte své telefonní číslo.",
+        "Stáhněte si aplikaci My Air a se stejným telefonním číslem si do 45 dnů založte běžný účet online přes BankID.",
+        "Proveďte alespoň 5 plateb kartou (plastovou nebo virtuální přes Apple Pay / Google Pay) v měsíci založení nebo v měsíci následujícím a Air Bank vám připíše 500 Kč."
       ],
-      "blogTitle": "mBank bonus 1 000 Kč za 10 plateb mobilem: Podmínky a postup",
-      "blogPerex": "Při založení účtu mKonto s promo kódem získáte 100 Kč za každou platbu mobilem či hodinkami v prvních 60 dnech (až 1 000 Kč).",
-      "blogContent": "<p>U <strong>mBank</strong> získáte uvítací bonus při založení bezplatného účtu <strong>mKonto</strong> přes akční odkaz se zadáním promo kódu do pole <em>Přicházím na základě akce</em>. Za každou platbu provedenou mobilem, chytrými hodinkami nebo platebním prstenem během prvních 60 dnů od otevření účtu vám banka připíše <strong>100 Kč</strong> (maximálně za 10 plateb, tedy <strong>1 000 Kč</strong>). Banka nevyžaduje žádný minimální měsíční příjem.</p>"
+      "blogTitle": "Air Bank bonus 500 Kč za založení účtu: Kompletní návod",
+      "blogPerex": "Při založení účtu u Air Bank přes zvací odkaz získáte odměnu 500 Kč za 5 běžných plateb kartou. Přečtěte si přesný postup.",
+      "blogContent": "<p>Běžný účet od <strong>Air Bank</strong> patří dlouhodobě k nejoblíbenějším účtům bez poplatků v České republice. Pokud si jej ale založíte napřímo přes hlavní stránku banky, nedostanete žádnou uvítací prémii. Pro získání <strong>bonusu 500 Kč</strong> je nutné před otevřením účtu zaregistrovat své telefonní číslo přes zvací tlačítko na této stránce.</p><h3>Jak přesně získat 500 Kč od Air Bank</h3><p>Celý proces zabere jen několik minut a nevyžaduje zasílání výplaty ani minimální měsíční obrat:</p><ol><li><strong>Registrace telefonního čísla:</strong> Nejprve přejděte přes tlačítko na zvací formulář a vyplňte své telefonní číslo. Tím systém Air Bank spáruje vaši budoucí žádost s nárokem na odměnu 500 Kč.</li><li><strong>Otevření účtu v aplikaci My Air:</strong> Do 45 dnů od registrace čísla si stáhněte mobilní aplikaci My Air a založte si běžný účet (Malý tarif je veden zcela zdarma).</li><li><strong>5 plateb kartou:</strong> V kalendářním měsíci, kdy se stanete klientem, nebo v měsíci bezprostředně následujícím zaplaťte alespoň 5krát debetní kartou v obchodě nebo na internetu.</li></ol><h3>Kombinace s odměnou 300 Kč měsíčně za O2</h3><p>Jakmile máte účet u Air Bank aktivní, můžete si v aplikaci zapnout program <strong>Unity</strong> (propojení s operátorem O2) a získávat dalších <strong>300 Kč každý měsíc</strong> (3 600 Kč ročně) při úhradě faktury O2 ve výši alespoň 600 Kč měsíčně.</p>",
+      "badge": "⚡ Nejrychlejší bonus (5 plateb)",
+      "badgeClass": "badge-fast",
+      "filterTags": "all fast no-income",
+      "seoTitle": "Air Bank bonus 500 Kč na vyzkoušení (2026) – Aktivace přes zvací odkaz",
+      "seoMeta": "Získejte 500 Kč zdarma od Air Bank jen za 5 plateb kartou (i za rohlík) + dalších 300 Kč měsíčně s O2. Pozor: bez registrace čísla přes zvací odkaz bonus nedostanete!",
+      "ratingValue": "4.9",
+      "reviewCount": "215"
     },
     {
       "id": "csas",
@@ -196,14 +266,62 @@
       ],
       "blogTitle": "Česká spořitelna bonus 1 200 Kč (3× 400 Kč) za založení účtu v Georgi",
       "blogPerex": "Česká spořitelna vyplácí novým klientům 1 200 Kč (3× 400 Kč) za 4 platby kartou měsíčně po dobu 3 měsíců. Samostatný bonus 500 Kč nabízí pro děti.",
-      "blogContent": "<p><strong>Česká spořitelna</strong> vyplácí odměnu novým dospělým klientům prostřednictvím programu <strong>Doporučte George</strong>. Pokud si otevřete účet Plus nebo Standard přes akční odkaz na této stránce a v prvních 3 měsících provedete alespoň <strong>4 platby kartou měsíčně</strong>, získáte <strong>3× 400 Kč (celkem 1 200 Kč)</strong>. Při 4 platbách kartou měsíčně je navíc vedení Plus účtu zcela zdarma.</p><h3>Dětský účet s bonusem 500 Kč</h3><p>Pro děti od 8 do 17 let nabízí Česká spořitelna odměnu <strong>5× 100 Kč (celkem 500 Kč)</strong> za provedení alespoň 3 plateb kartou měsíčně po dobu 5 měsíců.</p>"
+      "blogContent": "<p><strong>Česká spořitelna</strong> vyplácí odměnu novým dospělým klientům prostřednictvím programu <strong>Doporučte George</strong>. Pokud si otevřete účet Plus nebo Standard přes akční odkaz na této stránce a v prvních 3 měsících provedete alespoň <strong>4 platby kartou měsíčně</strong>, získáte <strong>3× 400 Kč (celkem 1 200 Kč)</strong>. Při 4 platbách kartou měsíčně je navíc vedení Plus účtu zcela zdarma.</p><h3>Dětský účet s bonusem 500 Kč</h3><p>Pro děti od 8 do 17 let nabízí Česká spořitelna odměnu <strong>5× 100 Kč (celkem 500 Kč)</strong> za provedení alespoň 3 plateb kartou měsíčně po dobu 5 měsíců.</p>",
+      "badge": "💎 Snadné podmínky (4 platby/měs.)",
+      "badgeClass": "badge-fast",
+      "filterTags": "all fast no-income",
+      "seoTitle": "Česká spořitelna bonus 1 200 Kč za založení účtu George (2026) + Kód RGN552X",
+      "seoMeta": "Otevřete si účet Plus v aplikaci George s promo kódem RGN552X a získejte 1 200 Kč (3× 400 Kč) jen za 4 platby kartou měsíčně bez podmínky příjmu + 500 Kč pro děti.",
+      "ratingValue": "4.8",
+      "reviewCount": "132"
+    },
+    {
+      "id": "mbank",
+      "slugBank": "mbank.html",
+      "slugBlog": "banka-mbank.html",
+      "name": "mBank",
+      "accountName": "mKonto",
+      "active": true,
+      "bonusAmount": 1000,
+      "bonusText": "1 000 Kč",
+      "referralBonus": "Až 1 000 Kč za každého přítele + prémie 1 000 Kč za každého třetího (max. 26 000 Kč)",
+      "specialBonus": "500 Kč pro děti (+ 500 Kč rodiči) / až 3 000 Kč pro OSVČ",
+      "validUntil": "31. 12. 2026",
+      "imageWebp": "/images/mbank.webp",
+      "imagePng": "/images/mbank.png",
+      "brandColor": "#008542",
+      "brandTextColor": "#ffffff",
+      "affiliateUrl": "https://www.mbank.cz/mgm/ucty-mkonto.html",
+      "termsUrl": "https://www.mbank.cz/informace-k-produktum/dokumenty-ke-stazeni/dokumenty/akce/doporucte-mbank_pravidla-leden2026.pdf",
+      "referralTermsUrl": "https://www.mbank.cz/mgm/ucty-mkonto.html",
+      "shortDescription": "Založte si mKonto s promo kódem a během prvních 60 dnů proveďte 10 plateb mobilem nebo hodinkami – za každou platbu získáte 100 Kč (celkem 1 000 Kč).",
+      "requirements": [
+        "Otevření žádosti přes tlačítko Získat bonus níže se zadáním akčního kódu",
+        "Nový klient starší 18 let zakládající účet mKonto online",
+        "10 plateb mobilem či hodinkami do 60 dnů (odměna 10× 100 Kč)"
+      ],
+      "steps": [
+        "Přejděte přes tlačítko Získat bonus na online žádost o bezplatný účet mKonto a vložte promo kód do pole Přicházím na základě akce.",
+        "Přidejte si kartu do Apple Pay, Google Pay, Garmin Pay nebo Xiaomi Pay.",
+        "Během prvních 60 dnů od založení účtu proveďte 10 plateb mobilem nebo hodinkami a získáte 10× 100 Kč (celkem 1 000 Kč)."
+      ],
+      "blogTitle": "mBank bonus 1 000 Kč za 10 plateb mobilem: Podmínky a postup",
+      "blogPerex": "Při založení účtu mKonto s promo kódem získáte 100 Kč za každou platbu mobilem či hodinkami v prvních 60 dnech (až 1 000 Kč).",
+      "blogContent": "<p>U <strong>mBank</strong> získáte uvítací bonus při založení bezplatného účtu <strong>mKonto</strong> přes akční odkaz se zadáním promo kódu do pole <em>Přicházím na základě akce</em>. Za každou platbu provedenou mobilem, chytrými hodinkami nebo platebním prstenem během prvních 60 dnů od otevření účtu vám banka připíše <strong>100 Kč</strong> (maximálně za 10 plateb, tedy <strong>1 000 Kč</strong>). Banka nevyžaduje žádný minimální měsíční příjem.</p>",
+      "badge": "📱 100 Kč za každou platbu mobilem",
+      "badgeClass": "badge-fast",
+      "filterTags": "all fast no-income",
+      "seoTitle": "mBank bonus 1 000 Kč za založení účtu mKonto (2026) + Promo kód martinv9748",
+      "seoMeta": "Založte si mKonto online s promo kódem martinv9748 a získejte 1 000 Kč (10× 100 Kč za platbu mobilem nebo hodinkami). Vedení za 0 Kč, bez podmínky příjmu.",
+      "ratingValue": "4.8",
+      "reviewCount": "164"
     },
     {
       "id": "partners",
       "slugBank": "partners.html",
       "slugBlog": "banka-partners.html",
       "name": "Partners Banka",
-      "accountName": "Účet Pro sebe  ",
+      "accountName": "Účet Pro sebe",
       "active": true,
       "bonusAmount": 500,
       "bonusText": "500 Kč",
@@ -230,144 +348,14 @@
       ],
       "blogTitle": "Partners Banka bonus 500 Kč s promo kódem CHCI500: Podmínky akce",
       "blogPerex": "Partners Banka vyplácí novým klientům odměnu 500 Kč za otevření účtu v aplikaci bez požadavků na minimální obrat nebo počet plateb.",
-      "blogContent": "<p><strong>Partners Banka</strong> nabízí jednorázový bonus bez nutnosti plnit měsíční obraty nebo počet plateb kartou. Stačí si do 30. 11. 2026 přes akční odkaz stáhnout aplikaci Partners Banka, založit bezplatný účet <em>Pro sebe</em> a v žádosti zadat promo kód <strong><code>CHCI500</code></strong>. Banka vám do 30 dnů od aktivace účtu připíše <strong>500 Kč</strong>.</p>"
-    },
-    {
-      "id": "kb",
-      "slugBank": "kb.html",
-      "slugBlog": "banka-kb.html",
-      "name": "Komerční banka",
-      "accountName": "Tarif Start v KB+  ",
-      "active": true,
-      "bonusAmount": 4000,
-      "bonusText": "Až 4 000 Kč",
-      "referralBonus": "Aktuálně bez MGM bonusu k běžnému účtu",
-      "specialBonus": "500 Kč pro děti + platební náramek Visa zdarma",
-      "validUntil": "30. 11. 2026",
-      "imageWebp": "/images/kb.webp",
-      "imagePng": "/images/kb.png",
-      "brandColor": "#e2001a",
-      "brandTextColor": "#ffffff",
-      "affiliateUrl": "https://www.kb.cz/cs/obcane/bonus-az-4-000-kc-pro-nove-klienty",
-      "termsUrl": "https://www.kb.cz/cs/obcane/bonus-az-4-000-kc-pro-nove-klienty",
-      "referralTermsUrl": "https://www.kb.cz/cs/obcane/bonus-pro-deti-500",
-      "shortDescription": "Získejte 1 500 Kč za 5 plateb kartou měsíčně, 1 500 Kč za příchozí obrat 15 000 Kč měsíčně po dobu 3 měsíců a dalších 1 000 Kč za převod účtu z jiné banky.",
-      "requirements": [
-        "Sjednání účtu v KB+ přes tlačítko Získat bonus níže (nový klient od 8/2026)",
-        "5 plateb kartou a příchozí obrat 15 000 Kč/měs. po dobu 3 měsíců (3 000 Kč)",
-        "Převod účtu z jiné banky v aplikaci KB+ (extra bonus 1 000 Kč)"
-      ],
-      "steps": [
-        "Klikněte na tlačítko Získat bonus, stáhněte si aplikaci KB+ nebo vyplňte žádost online a zvolte bezplatný tarif Start.",
-        "V každém z prvních 3 kalendářních měsíců zaplaťte alespoň 5krát kartou (získáte 3× 500 Kč = 1 500 Kč).",
-        "Ve stejných 3 měsících si na účet pošlete alespoň 15 000 Kč měsíčně z jiné banky (získáte dalších 3× 500 Kč = 1 500 Kč).",
-        "Pro získání čtvrté tisícovky (1 000 Kč) požádejte v aplikaci KB+ o automatický převod účtu z jiné banky se zrušením původního účtu."
-      ],
-      "blogTitle": "Komerční banka nabízí až 4 000 Kč novým klientům: Kompletní průvodce",
-      "blogPerex": "Aplikace KB+ přináší kombinovaný bonus až 4 000 Kč. Podívejte se na přesné počty plateb a výši obratu pro jednotlivé části odměny.",
-      "blogContent": "<p>Komerční banka pro nové klienty (bez běžného účtu u KB od 1. 8. 2026) v aplikaci <strong>KB+</strong> připravila kombinovaný bonus, jehož tři části banka vyhodnocuje zcela samostatně:</p><ul><li><strong>1 500 Kč za platby kartou (3× 500 Kč):</strong> Stačí v každém z prvních 3 celých kalendářních měsíců provést alespoň 5 plateb kartou.</li><li><strong>1 500 Kč za příchozí obrat (3× 500 Kč):</strong> Pokud vám v daném měsíci přijde na účet souhrnně alespoň 15 000 Kč z jiné banky, dostanete dalších 500 Kč měsíčně po dobu 3 měsíců.</li><li><strong>1 000 Kč za změnu banky:</strong> Požádáte-li o mobilitu se zrušením starého účtu u jiné banky, KB vám připíše jednorázově 1 000 Kč.</li></ul>"
-    },
-    {
-      "id": "unicredit",
-      "slugBank": "unicredit.html",
-      "slugBlog": "banka-unicredit.html",
-      "name": "UniCredit Bank",
-      "accountName": "Účet START  ",
-      "active": true,
-      "bonusAmount": 4000,
-      "bonusText": "Až 4 000 Kč",
-      "referralBonus": "Aktuálně bez MGM bonusu",
-      "specialBonus": "Až 2 200 Kč pro studenty (15–26 let) / 500 Kč pro děti",
-      "validUntil": "31. 12. 2026",
-      "imageWebp": "/images/unicredit.webp",
-      "imagePng": "/images/unicredit.png",
-      "brandColor": "#e2001a",
-      "brandTextColor": "#ffffff",
-      "affiliateUrl": "https://www.unicreditbank.cz/cs/obcane/ucty/ucty.html",
-      "termsUrl": "https://www.unicreditbank.cz/content/dam/cee2020-pws-cz/cz-dokumenty/kampane/Podminky-marketingove-kampane-ucty-start-open-top-s-odmenou-4000-01102026.pdf",
-      "referralTermsUrl": "https://www.unicreditbank.cz/cs/obcane/ucty/ucty.html",
-      "shortDescription": "Získejte 400 Kč každý měsíc po dobu 10 měsíců za provedení alespoň 10 plateb kartou měsíčně bez podmínky minimálního příjmu.",
-      "requirements": [
-        "Online založení účtu START přes tlačítko Získat bonus níže",
-        "Nový klient (18+ let) bez účtu u UniCredit Bank od 1. 1. 2025",
-        "10 plateb kartou měsíčně po dobu 10 měsíců (10× 400 Kč, 0 Kč příjem)"
-      ],
-      "steps": [
-        "Přejděte přes tlačítko Získat bonus na stránku banky a založte si účet START online (vedení je zdarma bez obratových podmínek).",
-        "Aktivujte si debetní kartu v mobilní aplikaci Smart Banking.",
-        "Každý kalendářní měsíc po dobu 10 měsíců proveďte alespoň 10 plateb kartou u obchodníků – za každý splněný měsíc obdržíte 400 Kč (celkem až 4 000 Kč)."
-      ],
-      "blogTitle": "UniCredit Bank: Jak získat až 4 000 Kč (10× 400 Kč) za placení kartou",
-      "blogPerex": "UniCredit Bank vyplácí novým klientům 400 Kč měsíčně po dobu 10 měsíců za 10 plateb kartou měsíčně bez nutnosti zasílat výplatu.",
-      "blogContent": "<p>Hlavní výhodou kampaně od <strong>UniCredit Bank</strong> u účtu START je absence obratových podmínek. Samotný účet START je veden zdarma a pro získání bonusu <strong>4 000 Kč (10× 400 Kč)</strong> stačí v každém z prvních 10 kalendářních měsíců provést alespoň <strong>10 plateb debetní kartou</strong>.</p>"
-    },
-    {
-      "id": "csob",
-      "slugBank": "csob.html",
-      "slugBlog": "banka-csob.html",
-      "name": "ČSOB",
-      "accountName": "Plus Konto  ",
-      "active": true,
-      "bonusAmount": 3000,
-      "bonusText": "Až 3 000 Kč",
-      "referralBonus": "Aktuálně bez MGM bonusu",
-      "specialBonus": "Až 1 500 Kč pro seniory (65+ let)",
-      "validUntil": "31. 12. 2026",
-      "imageWebp": "/images/csob.webp",
-      "imagePng": "/images/csob.png",
-      "brandColor": "#0099cc",
-      "brandTextColor": "#ffffff",
-      "affiliateUrl": "https://www.csob.cz/ucet3000",
-      "termsUrl": "https://www.csob.cz/ucet3000",
-      "referralTermsUrl": "https://www.csob.cz/aktivaceseniori2026",
-      "shortDescription": "První 3 měsíce dostáváte 500 Kč měsíčně za obrat 15 000 Kč a 5 plateb kartou, další 3 měsíce získáte 10 % zpět z plateb kartou až do výše 500 Kč měsíčně.",
-      "requirements": [
-        "Založení Plus Konta online přes tlačítko Získat bonus níže",
-        "Nový klient (18–64 let) bez běžného účtu u ČSOB v posledních 12 měsících",
-        "5 plateb kartou a příchozí obrat 15 000 Kč/měs. po dobu 6 měsíců (6× 500 Kč)"
-      ],
-      "steps": [
-        "Přejděte přes tlačítko Získat bonus na akční stránku ČSOB a založte si Plus Konto online přes BankID.",
-        "V prvních 3 kalendářních měsících splňte příchozí obrat min. 15 000 Kč/měs. a min. 5 plateb kartou měsíčně – získáte 3× 500 Kč (1 500 Kč).",
-        "Ve 4. až 6. měsíci pokračujte v plnění obratu 15 000 Kč a 5 plateb kartou – z každé platby kartou dostanete 10 % zpět až do výše 500 Kč měsíčně (dalších až 1 500 Kč)."
-      ],
-      "blogTitle": "ČSOB Plus Konto s bonusem až 3 000 Kč: Přesné podmínky a postup",
-      "blogPerex": "ČSOB kombinuje fixní odměnu 3× 500 Kč v prvních třech měsících s 10% cashbackem z plateb kartou (až 3× 500 Kč) v dalších třech měsících.",
-      "blogContent": "<p>Bezplatný účet <strong>Plus Konto od ČSOB</strong> přináší novým klientům (kteří neměli u ČSOB účet v posledních 12 měsících) odměnu rozdělenou do dvou tříměsíčních fází: v prvních 3 měsících získáte <strong>3× 500 Kč</strong> za příchozí platby min. 15 000 Kč měsíčně a 5 plateb kartou měsíčně. Ve 4. až 6. měsíci pak při splnění stejných podmínek získáváte <strong>10 % zpět z plateb kartou</strong> až do výše <strong>3× 500 Kč</strong>.</p>"
-    },
-    {
-      "id": "moneta",
-      "slugBank": "moneta.html",
-      "slugBlog": "banka-moneta.html",
-      "name": "MONETA Money Bank",
-      "accountName": "Účet Tom Plus  ",
-      "active": true,
-      "bonusAmount": 3000,
-      "bonusText": "Až 3 000 Kč",
-      "referralBonus": "Aktuálně bez MGM bonusu",
-      "specialBonus": "Dostupné již od 15 let věku",
-      "validUntil": "Do odvolání",
-      "imageWebp": "",
-      "imagePng": "",
-      "brandColor": "#002d72",
-      "brandTextColor": "#ffffff",
-      "affiliateUrl": "https://www.moneta.cz/ucty-a-karty/bezny-ucet",
-      "termsUrl": "https://www.moneta.cz/ucty-a-karty/bezny-ucet",
-      "referralTermsUrl": "https://www.moneta.cz/servis-pro-media/tiskove-zpravy/detail/moneta-vrati-novym-klientum-5-z-plateb-kartou-ziskat-mohou-az-3-000-korun",
-      "shortDescription": "MONETA vrací novým klientům u účtu Tom Plus 5 % z každé platby kartou až do výše 500 Kč měsíčně po dobu prvních 6 měsíců.",
-      "requirements": [
-        "Otevření účtu Tom Plus online přes tlačítko Získat bonus níže",
-        "Nový klient (15+ let) bez běžného účtu u MONETY v posledních 6 měsících",
-        "5 % zpět z plateb kartou po dobu 6 měsíců (max. 6× 500 Kč, 0 Kč příjem)"
-      ],
-      "steps": [
-        "Klikněte na tlačítko Získat bonus a otevřete si bezplatný účet Tom Plus online v aplikaci Smart Banka nebo na webu.",
-        "Plaťte za běžné nákupy novou debetní kartou.",
-        "Po dobu 6 kalendářních měsíců získáváte 5 % zpět z plateb kartou až do výše 500 Kč měsíčně (při útratě 10 000 Kč kartou měsíčně získáte maximálních 6× 500 Kč = 3 000 Kč)."
-      ],
-      "blogTitle": "MONETA Money Bank vrací až 3 000 Kč (6× 500 Kč) z nákupů k účtu Tom Plus",
-      "blogPerex": "Založte si bezplatný účet Tom Plus od MONETA Money Bank a získejte 5 % zpět z plateb kartou (až 500 Kč měsíčně) po dobu 6 měsíců.",
-      "blogContent": "<p>Pokud jste u MONETY v posledních 6 měsících neměli běžný účet a je vám alespoň 15 let, získáte k účtu <strong>Tom Plus</strong> odměnu až <strong>3 000 Kč</strong> formou 5% cashbacku z plateb debetní kartou (maximálně <strong>500 Kč měsíčně po dobu 6 měsíců</strong>). Banka nevyžaduje žádný minimální příchozí obrat.</p>"
+      "blogContent": "<p><strong>Partners Banka</strong> nabízí jednorázový bonus bez nutnosti plnit měsíční obraty nebo počet plateb kartou. Stačí si do 30. 11. 2026 přes akční odkaz stáhnout aplikaci Partners Banka, založit bezplatný účet <em>Pro sebe</em> a v žádosti zadat promo kód <strong><code>CHCI500</code></strong>. Banka vám do 30 dnů od aktivace účtu připíše <strong>500 Kč</strong>.</p>",
+      "badge": "🎁 Peníze ihned (0 plateb, 0 Kč vklad)",
+      "badgeClass": "badge-fast",
+      "filterTags": "all fast no-income",
+      "seoTitle": "Partners Banka bonus 500 Kč ihned bez podmínek (2026) – Promo kód CHCI500",
+      "seoMeta": "Jediný bankovní bonus v ČR zcela bez plateb kartou a bez vkladu! Založte si účet v aplikaci Partners Banka s kódem CHCI500 a získejte 500 Kč zdarma na účet.",
+      "ratingValue": "4.7",
+      "reviewCount": "89"
     },
     {
       "id": "airbankO2",
@@ -401,7 +389,179 @@
       ],
       "blogTitle": "Air Bank a O2 Unity: Jak dostávat 300 Kč každý měsíc (3 600 Kč ročně)",
       "blogPerex": "Propojením účtu Air Bank a služeb O2 získáte každý měsíc 300 Kč zpět na účet při úhradě vyúčtování O2 alespoň 600 Kč měsíčně.",
-      "blogContent": "<p>Zatímco většina bankovních bonusů končí po třech až dvanácti měsících, společný program <strong>Unity od Air Bank a O2</strong> vyplácí peníze dlouhodobě. Každý měsíc, kdy zaplatíte fakturu O2 v minimální výši <strong>600 Kč</strong> z účtu u Air Bank, vám banka připíše <strong>300 Kč</strong> – za rok tak získáte <strong>3 600 Kč</strong>.</p><h3>Podmínky pro vyplácení 300 Kč měsíčně</h3><ul><li>Jste klientem Air Bank i O2 (smlouvy jsou vedeny na stejné rodné číslo).</li><li>Vaše měsíční vyúčtování za služby O2 (mobilní tarif, pevný internet nebo O2 TV) činí alespoň <strong>600 Kč vč. DPH</strong>.</li><li>Toto vyúčtování zaplatíte bezhotovostně ze svého běžného účtu u Air Bank.</li></ul>"
+      "blogContent": "<p>Zatímco většina bankovních bonusů končí po třech až dvanácti měsících, společný program <strong>Unity od Air Bank a O2</strong> vyplácí peníze dlouhodobě. Každý měsíc, kdy zaplatíte fakturu O2 v minimální výši <strong>600 Kč</strong> z účtu u Air Bank, vám banka připíše <strong>300 Kč</strong> – za rok tak získáte <strong>3 600 Kč</strong>.</p><h3>Podmínky pro vyplácení 300 Kč měsíčně</h3><ul><li>Jste klientem Air Bank i O2 (smlouvy jsou vedeny na stejné rodné číslo).</li><li>Vaše měsíční vyúčtování za služby O2 (mobilní tarif, pevný internet nebo O2 TV) činí alespoň <strong>600 Kč vč. DPH</strong>.</li><li>Toto vyúčtování zaplatíte bezhotovostně ze svého běžného účtu u Air Bank.</li></ul>",
+      "badge": "♾️ Trvalá odměna 300 Kč každý měsíc",
+      "badgeClass": "badge-top",
+      "filterTags": "all no-income top-bonus",
+      "seoTitle": "Air Bank + O2 Unity bonus 3 600 Kč ročně (300 Kč každý měsíc) – Návod 2026",
+      "seoMeta": "Propojte si účet Air Bank se službami od O2 a dostávejte 300 Kč každý měsíc (3 600 Kč za rok) zpět na účet. Lze kombinovat se vstupním bonusem 500 Kč.",
+      "ratingValue": "4.9",
+      "reviewCount": "176"
+    },
+    {
+      "id": "kb",
+      "slugBank": "kb.html",
+      "slugBlog": "banka-kb.html",
+      "name": "Komerční banka",
+      "accountName": "Tarif Start v KB+",
+      "active": true,
+      "bonusAmount": 4000,
+      "bonusText": "Až 4 000 Kč",
+      "referralBonus": "Aktuálně bez MGM bonusu k běžnému účtu",
+      "specialBonus": "500 Kč pro děti + platební náramek Visa zdarma",
+      "validUntil": "30. 11. 2026",
+      "imageWebp": "/images/kb.webp",
+      "imagePng": "/images/kb.png",
+      "brandColor": "#e2001a",
+      "brandTextColor": "#ffffff",
+      "affiliateUrl": "https://www.kb.cz/cs/obcane/bonus-az-4-000-kc-pro-nove-klienty",
+      "termsUrl": "https://www.kb.cz/cs/obcane/bonus-az-4-000-kc-pro-nove-klienty",
+      "referralTermsUrl": "https://www.kb.cz/cs/obcane/bonus-pro-deti-500",
+      "shortDescription": "Získejte 1 500 Kč za 5 plateb kartou měsíčně, 1 500 Kč za příchozí obrat 15 000 Kč měsíčně po dobu 3 měsíců a dalších 1 000 Kč za převod účtu z jiné banky.",
+      "requirements": [
+        "Sjednání účtu v KB+ přes tlačítko Získat bonus níže (nový klient od 8/2026)",
+        "5 plateb kartou a příchozí obrat 15 000 Kč/měs. po dobu 3 měsíců (3 000 Kč)",
+        "Převod účtu z jiné banky v aplikaci KB+ (extra bonus 1 000 Kč)"
+      ],
+      "steps": [
+        "Klikněte na tlačítko Získat bonus, stáhněte si aplikaci KB+ nebo vyplňte žádost online a zvolte bezplatný tarif Start.",
+        "V každém z prvních 3 kalendářních měsíců zaplaťte alespoň 5krát kartou (získáte 3× 500 Kč = 1 500 Kč).",
+        "Ve stejných 3 měsících si na účet pošlete alespoň 15 000 Kč měsíčně z jiné banky (získáte dalších 3× 500 Kč = 1 500 Kč).",
+        "Pro získání čtvrté tisícovky (1 000 Kč) požádejte v aplikaci KB+ o automatický převod účtu z jiné banky se zrušením původního účtu."
+      ],
+      "blogTitle": "Komerční banka nabízí až 4 000 Kč novým klientům: Kompletní průvodce",
+      "blogPerex": "Aplikace KB+ přináší kombinovaný bonus až 4 000 Kč. Podívejte se na přesné počty plateb a výši obratu pro jednotlivé části odměny.",
+      "blogContent": "<p>Komerční banka pro nové klienty (bez běžného účtu u KB od 1. 8. 2026) v aplikaci <strong>KB+</strong> připravila kombinovaný bonus, jehož tři části banka vyhodnocuje zcela samostatně:</p><ul><li><strong>1 500 Kč za platby kartou (3× 500 Kč):</strong> Stačí v každém z prvních 3 celých kalendářních měsíců provést alespoň 5 plateb kartou.</li><li><strong>1 500 Kč za příchozí obrat (3× 500 Kč):</strong> Pokud vám v daném měsíci přijde na účet souhrnně alespoň 15 000 Kč z jiné banky, dostanete dalších 500 Kč měsíčně po dobu 3 měsíců.</li><li><strong>1 000 Kč za změnu banky:</strong> Požádáte-li o mobilitu se zrušením starého účtu u jiné banky, KB vám připíše jednorázově 1 000 Kč.</li></ul>",
+      "badge": "💰 Vysoká prémie + 1 000 Kč za změnu banky",
+      "badgeClass": "badge-top",
+      "filterTags": "all top-bonus",
+      "seoTitle": "Komerční banka bonus až 4 000 Kč pro nové klienty v KB+ (2026) – Podmínky",
+      "seoMeta": "Získejte až 4 000 Kč od Komerční banky k bezplatnému tarifu Start v aplikaci KB+: 1 500 Kč za platby kartou, 1 500 Kč za obrat a 1 000 Kč za převod účtu.",
+      "ratingValue": "4.7",
+      "reviewCount": "118"
+    },
+    {
+      "id": "unicredit",
+      "slugBank": "unicredit.html",
+      "slugBlog": "banka-unicredit.html",
+      "name": "UniCredit Bank",
+      "accountName": "Účet START",
+      "active": true,
+      "bonusAmount": 4000,
+      "bonusText": "Až 4 000 Kč",
+      "referralBonus": "Aktuálně bez MGM bonusu",
+      "specialBonus": "Až 2 200 Kč pro studenty (15–26 let) / 500 Kč pro děti",
+      "validUntil": "31. 12. 2026",
+      "imageWebp": "/images/unicredit.webp",
+      "imagePng": "/images/unicredit.png",
+      "brandColor": "#e2001a",
+      "brandTextColor": "#ffffff",
+      "affiliateUrl": "https://www.unicreditbank.cz/cs/obcane/ucty/ucty.html",
+      "termsUrl": "https://www.unicreditbank.cz/content/dam/cee2020-pws-cz/cz-dokumenty/kampane/Podminky-marketingove-kampane-ucty-start-open-top-s-odmenou-4000-01102026.pdf",
+      "referralTermsUrl": "https://www.unicreditbank.cz/cs/obcane/ucty/ucty.html",
+      "shortDescription": "Získejte 400 Kč každý měsíc po dobu 10 měsíců za provedení alespoň 10 plateb kartou měsíčně bez podmínky minimálního příjmu.",
+      "requirements": [
+        "Online založení účtu START přes tlačítko Získat bonus níže",
+        "Nový klient (18+ let) bez účtu u UniCredit Bank od 1. 1. 2025",
+        "10 plateb kartou měsíčně po dobu 10 měsíců (10× 400 Kč, 0 Kč příjem)"
+      ],
+      "steps": [
+        "Přejděte přes tlačítko Získat bonus na stránku banky a založte si účet START online (vedení je zdarma bez obratových podmínek).",
+        "Aktivujte si debetní kartu v mobilní aplikaci Smart Banking.",
+        "Každý kalendářní měsíc po dobu 10 měsíců proveďte alespoň 10 plateb kartou u obchodníků – za každý splněný měsíc obdržíte 400 Kč (celkem až 4 000 Kč)."
+      ],
+      "blogTitle": "UniCredit Bank: Jak získat až 4 000 Kč (10× 400 Kč) za placení kartou",
+      "blogPerex": "UniCredit Bank vyplácí novým klientům 400 Kč měsíčně po dobu 10 měsíců za 10 plateb kartou měsíčně bez nutnosti zasílat výplatu.",
+      "blogContent": "<p>Hlavní výhodou kampaně od <strong>UniCredit Bank</strong> u účtu START je absence obratových podmínek. Samotný účet START je veden zdarma a pro získání bonusu <strong>4 000 Kč (10× 400 Kč)</strong> stačí v každém z prvních 10 kalendářních měsíců provést alespoň <strong>10 plateb debetní kartou</strong>.</p>",
+      "badge": "💳 4 000 Kč bez podmínky příjmu",
+      "badgeClass": "badge-top",
+      "filterTags": "all no-income top-bonus",
+      "seoTitle": "UniCredit Bank bonus 4 000 Kč (10× 400 Kč) za založení účtu START 2026",
+      "seoMeta": "Jak získat 4 000 Kč od UniCredit Bank bez zasílání výplaty? Stačí 10 plateb kartou měsíčně u bezplatného účtu START + bonus až 2 200 Kč k účtu OPEN Young pro studenty.",
+      "ratingValue": "4.6",
+      "reviewCount": "94"
+    },
+    {
+      "id": "csob",
+      "slugBank": "csob.html",
+      "slugBlog": "banka-csob.html",
+      "name": "ČSOB",
+      "accountName": "Plus Konto",
+      "active": true,
+      "bonusAmount": 3000,
+      "bonusText": "Až 3 000 Kč",
+      "referralBonus": "Aktuálně bez MGM bonusu",
+      "specialBonus": "Až 1 500 Kč pro seniory (65+ let)",
+      "validUntil": "31. 12. 2026",
+      "imageWebp": "/images/csob.webp",
+      "imagePng": "/images/csob.png",
+      "brandColor": "#0099cc",
+      "brandTextColor": "#ffffff",
+      "affiliateUrl": "https://www.csob.cz/ucet3000",
+      "termsUrl": "https://www.csob.cz/ucet3000",
+      "referralTermsUrl": "https://www.csob.cz/aktivaceseniori2026",
+      "shortDescription": "První 3 měsíce dostáváte 500 Kč měsíčně za obrat 15 000 Kč a 5 plateb kartou, další 3 měsíce získáte 10 % zpět z plateb kartou až do výše 500 Kč měsíčně.",
+      "requirements": [
+        "Založení Plus Konta online přes tlačítko Získat bonus níže",
+        "Nový klient (18–64 let) bez běžného účtu u ČSOB v posledních 12 měsících",
+        "5 plateb kartou a příchozí obrat 15 000 Kč/měs. po dobu 6 měsíců (6× 500 Kč)"
+      ],
+      "steps": [
+        "Přejděte přes tlačítko Získat bonus na akční stránku ČSOB a založte si Plus Konto online přes BankID.",
+        "V prvních 3 kalendářních měsících splňte příchozí obrat min. 15 000 Kč/měs. a min. 5 plateb kartou měsíčně – získáte 3× 500 Kč (1 500 Kč).",
+        "Ve 4. až 6. měsíci pokračujte v plnění obratu 15 000 Kč a 5 plateb kartou – z každé platby kartou dostanete 10 % zpět až do výše 500 Kč měsíčně (dalších až 1 500 Kč)."
+      ],
+      "blogTitle": "ČSOB Plus Konto s bonusem až 3 000 Kč: Přesné podmínky a postup",
+      "blogPerex": "ČSOB kombinuje fixní odměnu 3× 500 Kč v prvních třech měsících s 10% cashbackem z plateb kartou (až 3× 500 Kč) v dalších třech měsících.",
+      "blogContent": "<p>Bezplatný účet <strong>Plus Konto od ČSOB</strong> přináší novým klientům (kteří neměli u ČSOB účet v posledních 12 měsících) odměnu rozdělenou do dvou tříměsíčních fází: v prvních 3 měsících získáte <strong>3× 500 Kč</strong> za příchozí platby min. 15 000 Kč měsíčně a 5 plateb kartou měsíčně. Ve 4. až 6. měsíci pak při splnění stejných podmínek získáváte <strong>10 % zpět z plateb kartou</strong> až do výše <strong>3× 500 Kč</strong>.</p>",
+      "badge": "🏦 Fixní bonus 1 500 Kč + 10% cashback",
+      "badgeClass": "badge-top",
+      "filterTags": "all top-bonus",
+      "seoTitle": "ČSOB Plus Konto bonus až 3 000 Kč za založení účtu online (2026)",
+      "seoMeta": "Založte si bezplatné Plus Konto od ČSOB přes BankID a získejte až 3 000 Kč (3× 500 Kč za aktivitu + až 3× 500 Kč jako 10% cashback z plateb kartou).",
+      "ratingValue": "4.7",
+      "reviewCount": "105"
+    },
+    {
+      "id": "moneta",
+      "slugBank": "moneta.html",
+      "slugBlog": "banka-moneta.html",
+      "name": "MONETA Money Bank",
+      "accountName": "Účet Tom Plus",
+      "active": true,
+      "bonusAmount": 3000,
+      "bonusText": "Až 3 000 Kč",
+      "referralBonus": "Aktuálně bez MGM bonusu",
+      "specialBonus": "Dostupné již od 15 let věku",
+      "validUntil": "Do odvolání",
+      "imageWebp": "",
+      "imagePng": "",
+      "brandColor": "#002d72",
+      "brandTextColor": "#ffffff",
+      "affiliateUrl": "https://www.moneta.cz/ucty-a-karty/bezny-ucet",
+      "termsUrl": "https://www.moneta.cz/ucty-a-karty/bezny-ucet",
+      "referralTermsUrl": "https://www.moneta.cz/servis-pro-media/tiskove-zpravy/detail/moneta-vrati-novym-klientum-5-z-plateb-kartou-ziskat-mohou-az-3-000-korun",
+      "shortDescription": "MONETA vrací novým klientům u účtu Tom Plus 5 % z každé platby kartou až do výše 500 Kč měsíčně po dobu prvních 6 měsíců.",
+      "requirements": [
+        "Otevření účtu Tom Plus online přes tlačítko Získat bonus níže",
+        "Nový klient (15+ let) bez běžného účtu u MONETY v posledních 6 měsících",
+        "5 % zpět z plateb kartou po dobu 6 měsíců (max. 6× 500 Kč, 0 Kč příjem)"
+      ],
+      "steps": [
+        "Klikněte na tlačítko Získat bonus a otevřete si bezplatný účet Tom Plus online v aplikaci Smart Banka nebo na webu.",
+        "Plaťte za běžné nákupy novou debetní kartou.",
+        "Po dobu 6 kalendářních měsíců získáváte 5 % zpět z plateb kartou až do výše 500 Kč měsíčně (při útratě 10 000 Kč kartou měsíčně získáte maximálních 6× 500 Kč = 3 000 Kč)."
+      ],
+      "blogTitle": "MONETA Money Bank vrací až 3 000 Kč (6× 500 Kč) z nákupů k účtu Tom Plus",
+      "blogPerex": "Založte si bezplatný účet Tom Plus od MONETA Money Bank a získejte 5 % zpět z plateb kartou (až 500 Kč měsíčně) po dobu 6 měsíců.",
+      "blogContent": "<p>Pokud jste u MONETY v posledních 6 měsících neměli běžný účet a je vám alespoň 15 let, získáte k účtu <strong>Tom Plus</strong> odměnu až <strong>3 000 Kč</strong> formou 5% cashbacku z plateb debetní kartou (maximálně <strong>500 Kč měsíčně po dobu 6 měsíců</strong>). Banka nevyžaduje žádný minimální příchozí obrat.</p>",
+      "badge": "🛒 5 % zpět z každého nákupu (od 15 let)",
+      "badgeClass": "badge-top",
+      "filterTags": "all no-income top-bonus",
+      "seoTitle": "MONETA Money Bank bonus až 3 000 Kč k účtu Tom Plus (5% cashback 2026)",
+      "seoMeta": "MONETA vrací novým klientům (již od 15 let) 5 % z každé platby kartou až do výše 500 Kč měsíčně po dobu 6 měsíců (celkem 3 000 Kč) bez podmínky příjmu.",
+      "ratingValue": "4.7",
+      "reviewCount": "91"
     }
   ],
   "guides": [
@@ -409,15 +569,57 @@
       "slug": "jak-ziskat-bonus.html",
       "category": "Strategie a návody",
       "readingTime": "6 min čtení",
-      "title": "Jak získat bankovní bonusy na maximum (až 26 200 Kč) – Kompletní strategie",
-      "metaDescription": "Podrobný návod, jak v roce 2026 zkombinovat založení účtů u českých bank, snadno splnit podmínky obratu i plateb kartou a získat až 26 200 Kč.",
+      "title": "Peníze zdarma na účet 2026: Jak vybrat až 26 200 Kč z bankovních bonusů (Kompletní návod)",
+      "metaDescription": "Přesný postup, jak v roce 2026 zkombinovat odměny za založení účtu online přes BankID za 5 minut. Které banky dávají peníze ihned bez vkladu a bez zasílání výplaty.",
       "perex": "České banky bojují o nové klienty vysokými odměnami. Podívejte se na osvědčený postup, jak legálně zkombinovat více účtů současně bez poplatků.",
       "keyTakeaways": [
         "Začněte u bank s nízkým počtem požadovaných plateb kartou: Air Bank (500 Kč za 5 plateb), Raiffeisenbank (až 6 000 Kč za 10 plateb měsíčně) a Česká spořitelna (1 200 Kč za 4 platby měsíčně).",
         "Všechny uváděné běžné účty mají založení i vedení za 0 Kč měsíčně.",
         "Podmínku měsíčního příjmu (15 000 Kč u KB a ČSOB) splníte i přeposláním peněz z vlastního účtu u jiné banky."
       ],
-      "content": "<h2>Proč banky vyplácejí tisíce korun za založení účtu</h2><p>Získat nového klienta stojí banku v marketingových kampaních tisíce korun. Místo utrácení za reklamu proto české banky vyplácejí <strong>odměnu za založení účtu přímo novému klientovi</strong>. Díky BankID si navíc účet otevřete z mobilu za 5 minut.</p><h2>Doporučené pořadí: Kde začít</h2><ol><li><strong><a href='/banky/airbank.html'>Air Bank (500 Kč)</a>:</strong> Stačí se registrovat přes zvací odkaz a 5krát zaplatit kartou do konce následujícího měsíce.</li><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank (až 6 000 Kč nebo 3 000 Kč)</a>:</strong> Nejvyšší bonus na trhu za 10 plateb kartou měsíčně po dobu 6 až 12 měsíců bez nutnosti posílat výplatu.</li><li><strong><a href='/banky/csas.html'>Česká spořitelna (1 200 Kč)</a>:</strong> Založení v aplikaci George přes zvací odkaz a 4 platby kartou měsíčně po dobu 3 měsíců (3× 400 Kč).</li><li><strong><a href='/banky/mbank.html'>mBank (1 000 Kč)</a>:</strong> Za každou z prvních 10 plateb mobilem či hodinkami do 60 dnů dostanete 100 Kč.</li></ol>"
+      "content": "<h2>Proč banky vyplácejí tisíce korun za založení účtu</h2><p>Získat nového klienta stojí banku v marketingových kampaních tisíce korun. Místo utrácení za reklamu proto české banky vyplácejí <strong>odměnu za založení účtu přímo novému klientovi</strong>. Díky BankID si navíc účet otevřete z mobilu za 5 minut bez chození na pobočku.</p><h2>Rychlý přehled: 5 nejjednodušších bonusů bez zasílání výplaty (9 200 Kč)</h2><div class='table-wrapper'><table class='comparison-table'><thead><tr><th>Pořadí a banka</th><th>Výše odměny</th><th>Podmínka</th><th>Promo kód / Aktivace</th></tr></thead><tbody><tr><td><strong>1. Raiffeisenbank</strong></td><td class='text-accent'><strong>Až 6 000 Kč</strong></td><td>10 plateb kartou měsíčně</td><td><a href='https://onb.rb.cz/onb-web?mgm=ra0al7' target='_blank' rel='noopener' class='btn btn-primary'>Aktivovat až 6 000 Kč</a></td></tr><tr><td><strong>2. Air Bank</strong></td><td class='text-accent'><strong>500 Kč</strong></td><td>5 plateb kartou</td><td><a href='https://www.airbank.cz/pozvani-pratel?referrer=pw4qr2' target='_blank' rel='noopener' class='btn btn-primary'>Registrovat číslo (500 Kč)</a></td></tr><tr><td><strong>3. Česká spořitelna</strong></td><td class='text-accent'><strong>1 200 Kč</strong></td><td>4 platby kartou měsíčně</td><td>Kód <code>RGN552X</code> – <a href='https://www.csas.cz/cs/page/doporucte-george' target='_blank' rel='noopener' data-promo='RGN552X' data-bank='Česká spořitelna'><strong>Zkopírovat a otevřít</strong></a></td></tr><tr><td><strong>4. mBank</strong></td><td class='text-accent'><strong>1 000 Kč</strong></td><td>10 plateb mobilem do 60 dnů</td><td>Kód <code>martinv9748</code> – <a href='https://www.mbank.cz/osobni/ucty/mkonto/' target='_blank' rel='noopener' data-promo='martinv9748' data-bank='mBank'><strong>Zkopírovat a otevřít</strong></a></td></tr><tr><td><strong>5. Partners Banka</strong></td><td class='text-accent'><strong>500 Kč</strong></td><td>0 plateb, 0 Kč obrat</td><td>Kód <code>CHCI500</code> – <a href='https://www.partnersbanka.cz/chci500' target='_blank' rel='noopener' data-promo='CHCI500' data-bank='Partners Banka'><strong>Zkopírovat a otevřít</strong></a></td></tr></tbody></table></div><h2>Doporučené pořadí krok za krokem: Kde začít ještě dnes</h2><ol><li><strong><a href='https://onb.rb.cz/onb-web?mgm=ra0al7' target='_blank' rel='noopener'>Raiffeisenbank (až 6 000 Kč nebo 3 000 Kč hotově)</a>:</strong> Nejvyšší bonus na trhu za 10 plateb kartou měsíčně po dobu 6 až 12 měsíců bez nutnosti posílat výplatu. Navíc získáte 1 000 Kč za každého doporučeného přítele. (<a href='/banky/raiffeisen.html'>Detail akce</a>)</li><li><strong><a href='https://www.airbank.cz/pozvani-pratel?referrer=pw4qr2' target='_blank' rel='noopener'>Air Bank (500 Kč + 3 600 Kč/rok s O2)</a>:</strong> Nejprve zaregistrujte své telefonní číslo přes zvací odkaz, do 45 dnů si založte účet v aplikaci My Air a 5krát zaplaťte kartou. (<a href='/banky/airbank.html'>Detail akce</a>)</li><li><strong><a href='https://www.csas.cz/cs/page/doporucte-george' target='_blank' rel='noopener' data-promo='RGN552X' data-bank='Česká spořitelna'>Česká spořitelna (1 200 Kč s kódem RGN552X)</a>:</strong> Založení v aplikaci George se zadáním promo kódu <code>RGN552X</code> a 4 platby kartou měsíčně po dobu 3 měsíců (3× 400 Kč). (<a href='/banky/csas.html'>Detail akce</a>)</li><li><strong><a href='https://www.mbank.cz/osobni/ucty/mkonto/' target='_blank' rel='noopener' data-promo='martinv9748' data-bank='mBank'>mBank (1 000 Kč s kódem martinv9748)</a>:</strong> Do pole <em>Přicházím na základě akce</em> zadejte kód <code>martinv9748</code>. Za každou z prvních 10 plateb mobilem či hodinkami do 60 dnů dostanete 100 Kč. (<a href='/banky/mbank.html'>Detail akce</a>)</li></ol>"
+    },
+    {
+      "slug": "penize-za-zalozeni-uctu-ihned-bez-vkladu.html",
+      "category": "Rychlé odměny ihned",
+      "readingTime": "5 min čtení",
+      "title": "Peníze za založení účtu ihned a bez vkladu 2026: Kde dostanete 500 až 2 700 Kč zdarma?",
+      "metaDescription": "Hledáte peníze zdarma na účet za registraci? Přehled českých bank, které vyplácejí bonus za založení účtu online ihned, bez vkladu a bez zasílání výplaty.",
+      "perex": "Potřebujete rychlou finanční odměnu bez složitého papírování a přesouvání výplaty? Vybrali jsme české banky s licencí ČNB, u kterých založíte účet přes BankID za 5 minut a peníze získáte zcela bez vkladu nebo jen za pár drobných nákupů v obchodě.",
+      "keyTakeaways": [
+        "Zcela bez vkladu a bez jediné platby kartou vyplácí 500 Kč Partners Banka (stačí zadat promo kód CHCI500 v žádosti).",
+        "Nejrychlejší bonusy za běžné nákupy (i za 10 Kč v pekárně) nabízí Air Bank (500 Kč za 5 plateb), mBank (1 000 Kč za 10 plateb mobilem s kódem martinv9748) a Česká spořitelna (1 200 Kč s kódem RGN552X).",
+        "Založení účtu přes Bankovní identitu (BankID) trvá 5 minut z mobilu a vedení všech uvedených účtů je za 0 Kč."
+      ],
+      "content": "<h2>Existují skutečně peníze zdarma za registraci na účet?</h2><p>Ano – a na rozdíl od pochybných nebankovních her nebo kryptoměnových platforem jde o <strong>oficiální marketingové prémie českých bank regulovaných Českou národní bankou</strong>. Banky vám raději vyplatí 500 až 6 000 Kč přímo na váš nový účet, než aby stejnou částku utratily za televizní reklamu.</p><h2>1. Bonus za založení účtu úplně bez vkladu (0 Kč obrat, 0 plateb)</h2><p>Pokud hledáte <strong>odměnu za založení účtu bez vkladu</strong>, jedinou bankou na českém trhu s nulovými požadavky na aktivitu je aktuálně <strong><a href='/banky/partners.html'>Partners Banka (500 Kč)</a></strong>:</p><ul><li><strong>Co musíte udělat:</strong> Stáhnout si aplikaci Partners Banka, založit si bezplatný účet <em>Pro sebe</em> přes BankID a v žádosti zadat promo kód <code>CHCI500</code>.</li><li><strong>Kolik musíte vložit nebo zaplatit:</strong> 0 Kč. Nemusíte provést ani jednu platbu kartou.</li><li><strong>Kdy peníze dorazí:</strong> Banka připisuje 500 Kč přímo na účet do 30 dnů od otevření.</li></ul><h2>2. Nejrychlejší peníze za pár drobných plateb mobilem (2 700 Kč celkem)</h2><p>Ještě vyšší odměnu získáte u trojice bank, kde stačí zaplatit párkrát v obchodě (klidně za rohlík nebo jízdenku MHD přes Apple Pay či Google Pay hned po založení účtu):</p><div class='table-wrapper'><table class='comparison-table'><thead><tr><th>Banka</th><th>Výše bonusu</th><th>Podmínka pro vyplacení</th><th>Nutný kód / Odkaz</th><th>Akce</th></tr></thead><tbody><tr><td><strong>Air Bank</strong></td><td class='text-accent'><strong>500 Kč</strong></td><td>5 plateb kartou (libovolná částka)</td><td>Nutná <a href='https://www.airbank.cz/pozvani-pratel?referrer=pw4qr2' target='_blank' rel='noopener'>registrace čísla zde</a></td><td><a href='https://www.airbank.cz/pozvani-pratel?referrer=pw4qr2' target='_blank' rel='noopener' class='btn btn-primary'>Získat 500 Kč</a></td></tr><tr><td><strong>mBank</strong></td><td class='text-accent'><strong>1 000 Kč</strong></td><td>10 plateb mobilem/hodinkami do 60 dnů (100 Kč za každou)</td><td>Kód: <code>martinv9748</code></td><td><a href='https://www.mbank.cz/osobni/ucty/mkonto/' target='_blank' rel='noopener' class='btn btn-primary' data-promo='martinv9748' data-bank='mBank'>Zkopírovat kód a získat 1 000 Kč</a></td></tr><tr><td><strong>Česká spořitelna</strong></td><td class='text-accent'><strong>1 200 Kč</strong></td><td>4 platby kartou měsíčně (3× 400 Kč)</td><td>Kód: <code>RGN552X</code></td><td><a href='https://www.csas.cz/cs/page/doporucte-george' target='_blank' rel='noopener' class='btn btn-primary' data-promo='RGN552X' data-bank='Česká spořitelna'>Zkopírovat kód a získat 1 200 Kč</a></td></tr></tbody></table></div><h2>3. Kde získat nejvíc peněz dlouhodobě (až 6 000 Kč bez výplaty)</h2><p>Jakmile vyčerpáte rychlé bonusy, přidejte si <strong><a href='/banky/raiffeisen.html'>Chytrý účet od Raiffeisenbank</a></strong>. Přes <a href='https://onb.rb.cz/onb-web?mgm=ra0al7' target='_blank' rel='noopener'>tento akční odkaz</a> si sami zvolíte buď <strong>3 000 Kč v hotovosti (6× 500 Kč)</strong> za 10 plateb kartou měsíčně, nebo až <strong>6 000 Kč (12× 500 Kč)</strong> formou cashbacku za potraviny či Netflix/Spotify. Navíc za každého kamaráda, kterému účet doporučíte, dostanete <strong>1 000 Kč (nebo 2 000 Kč u OSVČ)</strong>.</p>"
+    },
+    {
+      "slug": "ktere-banky-davaji-penize-za-zalozeni-uctu-2026.html",
+      "category": "Velké srovnání 2026",
+      "readingTime": "6 min čtení",
+      "title": "Které banky dávají peníze za založení účtu v roce 2026? (Kompletní tabulka 10 bank)",
+      "metaDescription": "Zjistěte, u jaké banky dostanete peníze za založení účtu v roce 2026. Přehledná tabulka všech 10 bank v ČR, výše odměn (500 až 6 000 Kč), promo kódy a skryté háčky.",
+      "perex": "Ptáte se, která banka dává bonus za založení účtu a kde jsou podmínky nejjednodušší? Sestavili jsme kompletní srovnávací tabulku všech 10 bankovních akcí v České republice pro rok 2026 – seřazenou podle toho, jak snadno a rychle se k penězům dostanete.",
+      "keyTakeaways": [
+        "Celkem 10 bankovních programů v ČR aktuálně vyplácí novým klientům odměny v souhrnné výši až 26 200 Kč.",
+        "U 8 z 10 bank nemusíte dokládat příjem ani posílat výplatu – stačí jen platit kartou nebo mobilem.",
+        "Pozor na nejčastější chybu: u Air Bank, mBank a České spořitelny nedostanete při založení napřímo přes hlavní web banky ani korunu – je nutné použít zvací odkaz nebo promo kód."
+      ],
+      "content": "<h2>Přehledová tabulka: U jaké banky dostanu peníze za založení účtu (2026)</h2><p>V tabulce níže najdete všechny aktuálně běžící kampaně. Všechny uvedené účty mají <strong>vedení za 0 Kč</strong> a lze je otevřít z mobilu přes BankID:</p><div class='table-wrapper'><table class='comparison-table'><thead><tr><th>Banka a účet</th><th>Odměna</th><th>Vyžaduje příjem?</th><th>Co musíte splnit</th><th>Promo kód / Aktivace</th></tr></thead><tbody><tr><td><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank</a></strong><br><small>Chytrý účet</small></td><td class='text-accent'><strong>3 000 – 6 000 Kč</strong></td><td>NE (0 Kč)</td><td>10 plateb kartou měsíčně</td><td><a href='https://onb.rb.cz/onb-web?mgm=ra0al7' target='_blank' rel='noopener' class='btn btn-primary'>Aktivovat bonus</a></td></tr><tr><td><strong><a href='/banky/airbank.html'>Air Bank</a></strong><br><small>Malý tarif</small></td><td class='text-accent'><strong>500 Kč</strong></td><td>NE (0 Kč)</td><td>5 plateb kartou do konce dalšího měsíce</td><td><a href='https://www.airbank.cz/pozvani-pratel?referrer=pw4qr2' target='_blank' rel='noopener' class='btn btn-primary'>Registrovat číslo</a></td></tr><tr><td><strong><a href='/banky/csas.html'>Česká spořitelna</a></strong><br><small>Plus účet v Georgi</small></td><td class='text-accent'><strong>1 200 Kč</strong></td><td>NE (0 Kč)</td><td>4 platby kartou měsíčně (3 měsíce)</td><td>Kód <code>RGN552X</code><br><a href='https://www.csas.cz/cs/page/doporucte-george' target='_blank' rel='noopener' data-promo='RGN552X' data-bank='Česká spořitelna'>Zkopírovat a otevřít</a></td></tr><tr><td><strong><a href='/banky/mbank.html'>mBank</a></strong><br><small>mKonto</small></td><td class='text-accent'><strong>1 000 Kč</strong></td><td>NE (0 Kč)</td><td>10 plateb mobilem/hodinkami do 60 dnů</td><td>Kód <code>martinv9748</code><br><a href='https://www.mbank.cz/osobni/ucty/mkonto/' target='_blank' rel='noopener' data-promo='martinv9748' data-bank='mBank'>Zkopírovat a otevřít</a></td></tr><tr><td><strong><a href='/banky/partners.html'>Partners Banka</a></strong><br><small>Účet Pro sebe</small></td><td class='text-accent'><strong>500 Kč</strong></td><td>NE (0 Kč)</td><td>Pouze založení účtu s kódem</td><td>Kód <code>CHCI500</code><br><a href='https://www.partnersbanka.cz/chci500' target='_blank' rel='noopener' data-promo='CHCI500' data-bank='Partners Banka'>Zkopírovat a otevřít</a></td></tr><tr><td><strong><a href='/banky/unicredit.html'>UniCredit Bank</a></strong><br><small>Účet START</small></td><td class='text-accent'><strong>4 000 Kč</strong></td><td>NE (0 Kč)</td><td>10 plateb kartou měsíčně (10× 400 Kč)</td><td><a href='https://www.unicreditbank.cz/cs/obcane/ucty/ucty.html' target='_blank' rel='noopener'>Web banky</a></td></tr><tr><td><strong><a href='/banky/kb.html'>Komerční banka</a></strong><br><small>Tarif Start (KB+)</small></td><td class='text-accent'><strong>Až 4 000 Kč</strong></td><td>15 000 Kč/měs. (pro plný bonus)</td><td>5 plateb kartou (1 500 Kč) + obrat (1 500 Kč) + mobilita (1 000 Kč)</td><td><a href='https://www.kb.cz/cs/obcane/bonus-az-4-000-kc-pro-nove-klienty' target='_blank' rel='noopener'>Web banky</a></td></tr><tr><td><strong><a href='/banky/csob.html'>ČSOB</a></strong><br><small>Plus Konto</small></td><td class='text-accent'><strong>Až 3 000 Kč</strong></td><td>15 000 Kč/měs.</td><td>5 plateb kartou + obrat 15 000 Kč po dobu 6 měsíců</td><td><a href='https://www.csob.cz/ucet3000' target='_blank' rel='noopener'>Web banky</a></td></tr><tr><td><strong><a href='/banky/moneta.html'>MONETA</a></strong><br><small>Tom Plus</small></td><td class='text-accent'><strong>Až 3 000 Kč</strong></td><td>NE (0 Kč)</td><td>5 % cashback z plateb kartou (max. 6× 500 Kč)</td><td><a href='https://www.moneta.cz/ucty-a-karty/bezny-ucet' target='_blank' rel='noopener'>Web banky</a></td></tr></tbody></table></div><h2>Které 3 banky vybrat jako první?</h2><p>Pokud nechcete řešit přeposílání 15 000 Kč měsíčně, založte si nejprve kombinaci <strong><a href='https://onb.rb.cz/onb-web?mgm=ra0al7' target='_blank' rel='noopener'>Raiffeisenbank (až 6 000 Kč)</a> + <a href='https://www.airbank.cz/pozvani-pratel?referrer=pw4qr2' target='_blank' rel='noopener'>Air Bank (500 Kč)</a> + <a href='https://www.csas.cz/cs/page/doporucte-george' target='_blank' rel='noopener' data-promo='RGN552X' data-bank='Česká spořitelna'>Česká spořitelna s kódem RGN552X (1 200 Kč)</a></strong>. Všechny tři účty založíte online za 15 minut a odměny posbíráte běžným placením v supermarketu.</p>"
+    },
+    {
+      "slug": "studentsky-ucet-unicredit-open-young-srovnani.html",
+      "category": "Pro studenty (15–26 let)",
+      "readingTime": "4 min čtení",
+      "title": "Studentský účet s bonusem 2026: UniCredit OPEN Young (2 200 Kč) vs. Raiffeisenbank a MONETA",
+      "metaDescription": "Porovnání nejlepších studentských účtů s bonusem v roce 2026. Jak získat až 2 200 Kč u UniCredit Bank (OPEN Young), 3 000 Kč u MONETY nebo 6 000 Kč u Raiffeisenbank.",
+      "perex": "Je vám mezi 15 a 26 lety? Banky o studenty a mladé dospělé bojují ještě štědřeji než o běžné klienty – a většina studentů vůbec netuší, že od 15 či 18 let mají nárok i na plnohodnotné „dospělé“ bonusy ve výši až 6 000 Kč.",
+      "keyTakeaways": [
+        "UniCredit Bank nabízí k účtu OPEN Young (15–26 let) bonus až 2 200 Kč (400 Kč na zálohu ISIC + až 1 800 Kč v programu odměn).",
+        "Od 15 let věku dosáhnete u MONETY na plný bonus až 3 000 Kč (5 % zpět z plateb kartou po dobu 6 měsíců).",
+        "Jakmile dovršíte 18 let, vyplatí se místo studentského účtu otevřít Chytrý účet u Raiffeisenbank s bonusem až 6 000 Kč + 1 200 Kč u České spořitelny."
+      ],
+      "content": "<h2>UniCredit Bank OPEN Young: Podmínky bonusu až 2 200 Kč</h2><p>Účet <strong>OPEN Young od <a href='/banky/unicredit.html'>UniCredit Bank</a></strong> je určen mladým lidem od 15 do 26 let (bez nutnosti potvrzení o studiu). Vedení účtu i výběry ze všech bankomatů po celém světě jsou zdarma. Odměna až 2 200 Kč se skládá ze dvou částí:</p><ul><li><strong>400 Kč příspěvek na průkaz ISIC:</strong> Pro studenty mezi 15 a 19 lety jako kompenzace poplatku za vydání školního průkazu ISIC.</li><li><strong>Až 1 800 Kč (6× 300 Kč) za aktivitu:</strong> Po dobu prvních 6 měsíců získáte 300 Kč měsíčně při provedení alespoň 3 plateb kartou (mobilní peněženkou) měsíčně.</li></ul><h2>Trik pro studenty 18+: Vezměte si 4 000 Kč až 6 000 Kč za „dospělý“ účet</h2><p>Pokud už vám bylo 18 let, <strong>neomezujte se jen na studentské tarify</strong>. Běžné osobní účty jsou dnes rovněž zdarma bez podmínek a vyplácejí mnohem vyšší částky:</p><ol><li><strong><a href='https://onb.rb.cz/onb-web?mgm=ra0al7' target='_blank' rel='noopener'>Raiffeisenbank Chytrý účet (až 6 000 Kč)</a>:</strong> Od 18 let máte nárok na 6× 500 Kč (3 000 Kč hotově) nebo 12× 500 Kč (6 000 Kč cashback na potraviny či Spotify/Netflix/ChatGPT) jen za 10 plateb kartou měsíčně.</li><li><strong><a href='https://www.csas.cz/cs/page/doporucte-george' target='_blank' rel='noopener' data-promo='RGN552X' data-bank='Česká spořitelna'>Česká spořitelna s kódem RGN552X (1 200 Kč)</a>:</strong> Stačí 4 platby kartou měsíčně po dobu 3 měsíců (3× 400 Kč).</li><li><strong><a href='https://www.mbank.cz/osobni/ucty/mkonto/' target='_blank' rel='noopener' data-promo='martinv9748' data-bank='mBank'>mBank mKonto s kódem martinv9748 (1 000 Kč)</a>:</strong> 100 Kč za každou z prvních 10 plateb telefonem nebo hodinkami.</li><li><strong><a href='https://www.airbank.cz/pozvani-pratel?referrer=pw4qr2' target='_blank' rel='noopener'>Air Bank (500 Kč)</a>:</strong> Nejjednodušších 500 Kč za 5 plateb kartou po předchozí registraci telefonního čísla.</li></ol>"
     },
     {
       "slug": "bankovni-bonusy-za-doporuceni-mgm.html",
@@ -557,6 +759,14 @@
     {
       "question": "Musím si na nový účet převádět výplatu od zaměstnavatele?",
       "answer": "Nemusíte. Většina bank (Air Bank, Raiffeisenbank, Česká spořitelna, mBank, Partners Banka, UniCredit, MONETA) vyžaduje pouze platby kartou. U Komerční banky a ČSOB stačí pro splnění příchozího obratu 15 000 Kč měsíčně poslat peníze z vašeho stávajícího účtu u jiné banky."
+    },
+    {
+      "question": "Která banka dává peníze za založení účtu ihned a bez vkladu?",
+      "answer": "Zcela bez vkladu a bez nutnosti provést jedinou platbu kartou vyplácí 500 Kč Partners Banka (stačí v žádosti zadat promo kód CHCI500). Velmi rychle vyplatí odměnu také Air Bank (500 Kč po 5 platbách kartou) a mBank (1 000 Kč za 10 plateb mobilem s kódem martinv9748)."
+    },
+    {
+      "question": "Proč musím u Air Bank, mBank a České spořitelny použít zvací odkaz nebo promo kód?",
+      "answer": "Tyto tři banky vyplácejí uvítací bonus výhradně v rámci programu doporučení (Member-Get-Member). Pokud si účet založíte napřímo přes hlavní stránku banky bez předchozí registrace přes zvací odkaz (Air Bank) nebo bez zadání promo kódu (martinv9748 u mBank, RGN552X u České spořitelny), systém vám odměnu nepřizná."
     }
   ],
   "expiredCampaigns": [
