@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "15. 10. 2026",
-  "totalPossibleBonus": "26 200 Kč",
+  "lastUpdated": "6. 12. 2026",
+  "totalPossibleBonus": "22 300 Kč",
   "bonusHistory": {
     "periods": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
     "series": [
@@ -204,7 +204,7 @@
       "slugBlog": "banka-partners.html",
       "name": "Partners Banka",
       "accountName": "Účet Pro sebe  ",
-      "active": true,
+      "active": false,
       "bonusAmount": 500,
       "bonusText": "500 Kč",
       "referralBonus": "Program Doporuč a získej přímo v mobilní aplikaci",
@@ -238,7 +238,7 @@
       "slugBlog": "banka-kb.html",
       "name": "Komerční banka",
       "accountName": "Tarif Start v KB+  ",
-      "active": true,
+      "active": false,
       "bonusAmount": 4000,
       "bonusText": "Až 4 000 Kč",
       "referralBonus": "Aktuálně bez MGM bonusu k běžnému účtu",
@@ -438,14 +438,14 @@
       "category": "Pro děti a studenty",
       "readingTime": "5 min čtení",
       "title": "Dětské a studentské účty s bonusem: Srovnání podmínek a odměn",
-      "metaDescription": "Velké srovnání dětských a studentských účtů s finančním bonusem. Raiffeisenbank (900 Kč), Česká spořitelna (500 Kč), mBank (500 Kč), KB (500 Kč) a UniCredit (2 200 Kč).",
+      "metaDescription": "Velké srovnání dětských a studentských účtů s finančním bonusem. Raiffeisenbank (900 Kč), Česká spořitelna (500 Kč), mBank (500 Kč) a UniCredit (2 200 Kč).",
       "perex": "Založení účtu pro dítě nebo studenta přináší dvojí výhodu: děti se naučí hospodařit s penězi v mobilní aplikaci a banky jim na start připíší stovky až tisíce korun.",
       "keyTakeaways": [
         "Raiffeisenbank dává dětem a studentům (8–17 let) 900 Kč (3× 300 Kč) za 3 platby kartou měsíčně po dobu 3 měsíců.",
         "Česká spořitelna vyplácí dětem 500 Kč (5× 100 Kč za 3 platby kartou měsíčně) a mBank 500 Kč za vklad min. 100 Kč.",
         "Studenti od 15 let dosáhnou na bonus až 3 000 Kč u MONETY nebo až 2 200 Kč u UniCredit Bank."
       ],
-      "content": "<h2>Dětské účty do 15 let</h2><p>Rodiče mohou dnes dětský účet založit plně online ze svého mobilního bankovnictví:</p><ul><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank – 900 Kč</a>:</strong> Pro děti od 8 do 17 let za 3 platby kartou měsíčně po dobu 3 měsíců (3× 300 Kč).</li><li><strong><a href='/banky/csas.html'>Česká spořitelna – 500 Kč</a>:</strong> Děti od 8 do 17 let získají 5× 100 Kč za alespoň 3 platby kartou měsíčně po dobu 5 měsíců.</li><li><strong><a href='/banky/mbank.html'>mBank – 500 Kč pro dítě</a>:</strong> Při založení mKonta pro děti s promo kódem rodiče a zaslání min. 100 Kč na účet do konce následujícího měsíce.</li><li><strong><a href='/banky/kb.html'>Komerční banka – 500 Kč</a>:</strong> Při vkladu alespoň 500 Kč na nový dětský účet do 2 měsíců od založení přidá KB dalších 500 Kč.</li></ul>"
+      "content": "<h2>Dětské účty do 15 let</h2><p>Rodiče mohou dnes dětský účet založit plně online ze svého mobilního bankovnictví:</p><ul><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank – 900 Kč</a>:</strong> Pro děti od 8 do 17 let za 3 platby kartou měsíčně po dobu 3 měsíců (3× 300 Kč).</li><li><strong><a href='/banky/csas.html'>Česká spořitelna – 500 Kč</a>:</strong> Děti od 8 do 17 let získají 5× 100 Kč za alespoň 3 platby kartou měsíčně po dobu 5 měsíců.</li><li><strong><a href='/banky/mbank.html'>mBank – 500 Kč pro dítě</a>:</strong> Při založení mKonta pro děti s promo kódem rodiče a zaslání min. 100 Kč na účet do konce následujícího měsíce.</li></ul><p>Akce Komerční banky s bonusem 500 Kč pro děti skončila 30. 11. 2026; novou nabídku se nepodařilo ověřit.</p>"
     },
     {
       "slug": "podnikatelske-ucty-s-bonusem-osvc.html",
@@ -465,14 +465,14 @@
       "category": "Praktické tipy",
       "readingTime": "4 min čtení",
       "title": "Jak splnit podmínku 15 000 Kč obratu a plateb kartou bez změny výplaty",
-      "metaDescription": "Praktické tipy, jak splnit podmínku příchozího obratu 15 000 Kč u KB a ČSOB bez změny výplaty v práci a které transakce kartou banky neuznávají.",
+      "metaDescription": "Praktické tipy, jak splnit podmínku příchozího obratu 15 000 Kč u bank bez změny výplaty v práci a které transakce kartou banky neuznávají.",
       "perex": "Kvůli bankovnímu bonusu nemusíte v zaměstnání hlásit nové číslo účtu. Ukážeme vám, jak podmínky bank splnit pomocí trvalého příkazu.",
       "keyTakeaways": [
         "Žádná z českých bank nevyžaduje, aby příchozích 15 000 Kč posílal zaměstnavatel – stačí převod z vašeho druhého účtu v jiné bance.",
         "Pro splnění počtu plateb kartou (4 až 10 plateb měsíčně) neplatí dobíjení Revolutu, sázkových kanceláří ani výběry z bankomatu.",
         "Platby přes Apple Pay a Google Pay u běžných obchodníků se započítávají vždy."
       ],
-      "content": "<h2>Příchozí obrat 15 000 Kč bez přesunu výplaty</h2><p>V podmínkách akcí u <a href='/banky/kb.html'>Komerční banky</a> i <a href='/banky/csob.html'>ČSOB</a> je vyžadován příchozí obrat alespoň 15 000 Kč měsíčně. Bankovní systém nerozlišuje, zda peníze přišly od zaměstnavatele, nebo z vašeho stávajícího účtu u jiné banky. Jedinou podmínkou je, že nesmí jít o převod mezi dvěma účty u téže banky.</p>"
+      "content": "<h2>Příchozí obrat 15 000 Kč bez přesunu výplaty</h2><p>V podmínkách některých bankovních akcí, například u <a href='/banky/csob.html'>ČSOB</a>, je vyžadován příchozí obrat alespoň 15 000 Kč měsíčně. Bankovní systém nerozlišuje, zda peníze přišly od zaměstnavatele, nebo z vašeho stávajícího účtu u jiné banky. Jedinou podmínkou je, že nesmí jít o převod mezi dvěma účty u téže banky.</p>"
     },
     {
       "slug": "daneni-bankovnich-bonusu.html",
@@ -491,15 +491,15 @@
       "slug": "zmena-banky-online-mobilita.html",
       "category": "Návody",
       "readingTime": "4 min čtení",
-      "title": "Změna banky online (mobilita účtu): Jak převést trvalé příkazy a získat 1 000 Kč",
-      "metaDescription": "Jak funguje zákonná služba změny banky (mobilita účtu) v ČR? Nechte novou banku převést vaše trvalé příkazy a inkasa a získejte za to bonus 1 000 Kč.",
+      "title": "Změna banky online (mobilita účtu): Jak převést trvalé příkazy a inkasa",
+      "metaDescription": "Jak funguje zákonná služba změny banky (mobilita účtu) v ČR? Nechte novou banku převést vaše trvalé příkazy a inkasa.",
       "perex": "Nechcete ručně přepisovat trvalé příkazy a inkasa v novém bankovnictví? Využijte bezplatnou službu Změna banky.",
       "keyTakeaways": [
         "Změna banky (mobilita) je ze zákona bezplatná služba dostupná v mobilní aplikaci nové banky.",
         "Nová banka převede trvalé příkazy, inkasa a na přání starý účet zruší.",
-        "Komerční banka vyplácí za využití mobility se zrušením původního účtu extra bonus 1 000 Kč."
+        "Před podáním žádosti si ověřte, zda banka aktuálně nabízí odměnu za využití mobility."
       ],
-      "content": "<h2>Jak funguje mobilita účtu</h2><p>Podle zákona o platebním styku musí každá banka v ČR umožnit bezplatný převod platebního účtu. <a href='/banky/kb.html'>Komerční banka</a> za využití této služby spojené se zrušením starého účtu vyplácí <strong>1 000 Kč navíc</strong> (celkem až 4 000 Kč).</p>"
+      "content": "<h2>Jak funguje mobilita účtu</h2><p>Podle zákona o platebním styku musí každá banka v ČR umožnit bezplatný převod platebního účtu. Mobilitu lze využít nezávisle na tom, zda banka nabízí bonus; nabídku Komerční banky s odměnou za převod účtu banka ukončila 30. 11. 2026 a novou nabídku se nepodařilo ověřit.</p>"
     },
     {
       "slug": "zalozeni-uctu-pres-bankid.html",
@@ -548,7 +548,7 @@
     },
     {
       "question": "Je založení a vedení účtu s bonusem skutečně zdarma?",
-      "answer": "Ano. Všechny běžné účty zařazené v našem přehledu (Air Bank Malý tarif, Raiffeisenbank Chytrý účet, Česká spořitelna, mBank mKonto, Partners Banka Pro sebe, KB Start, UniCredit START, ČSOB Plus Konto i MONETA Tom Plus) mají online založení i vedení účtu bez poplatků."
+      "answer": "Ano. Všechny běžné účty zařazené v našem přehledu (Air Bank Malý tarif, Raiffeisenbank Chytrý účet, Česká spořitelna, mBank mKonto, UniCredit START, ČSOB Plus Konto i MONETA Tom Plus) mají online založení i vedení účtu bez poplatků."
     },
     {
       "question": "Mohu si založit účet u více bank současně?",
@@ -556,10 +556,31 @@
     },
     {
       "question": "Musím si na nový účet převádět výplatu od zaměstnavatele?",
-      "answer": "Nemusíte. Většina bank (Air Bank, Raiffeisenbank, Česká spořitelna, mBank, Partners Banka, UniCredit, MONETA) vyžaduje pouze platby kartou. U Komerční banky a ČSOB stačí pro splnění příchozího obratu 15 000 Kč měsíčně poslat peníze z vašeho stávajícího účtu u jiné banky."
+      "answer": "Nemusíte. Většina bank (Air Bank, Raiffeisenbank, Česká spořitelna, mBank, UniCredit, MONETA) vyžaduje pouze platby kartou. U ČSOB stačí pro splnění příchozího obratu 15 000 Kč měsíčně poslat peníze z vašeho stávajícího účtu u jiné banky."
     }
   ],
   "expiredCampaigns": [
+    {
+      "bank": "Partners Banka",
+      "name": "Partners Banka – Chci500 s kódem CHCI500",
+      "bonusText": "500 Kč",
+      "ended": "30. 11. 2026",
+      "note": "Nový klient získal 500 Kč za založení hlavního účtu v aplikaci a zadání kódu CHCI500. Oficiální stránka potvrzuje konec akce; novou nabídku pro nové klienty se nepodařilo ověřit."
+    },
+    {
+      "bank": "Komerční banka",
+      "name": "Komerční banka – Bonus až 4 000 Kč k účtu Start v KB+",
+      "bonusText": "Až 4 000 Kč",
+      "ended": "30. 11. 2026",
+      "note": "Kombinace odměn za platby kartou, příchozí obrat a převod účtu. Oficiální stránka potvrzuje konec akce; novou nabídku pro nové klienty se nepodařilo ověřit."
+    },
+    {
+      "bank": "Komerční banka",
+      "name": "Komerční banka – Bonus 500 Kč za založení účtu pro dítě",
+      "bonusText": "500 Kč",
+      "ended": "30. 11. 2026",
+      "note": "Odměna pro nové klienty do 18 let při sjednání dětského běžného nebo spořicího účtu. Oficiální stránka potvrzuje konec akce."
+    },
     {
       "bank": "mBank",
       "name": "mBank – Letní akce s kartou VISA (kód VISA)",

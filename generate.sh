@@ -14,6 +14,7 @@ rm -f blog/mbank.html banky/index.html
 python3 - << 'EOF'
 import json
 import os
+from datetime import datetime
 
 with open("data.json", "r", encoding="utf-8") as f:
     data = json.load(f)
@@ -39,6 +40,7 @@ faqs = data.get("faqs", [])
 expired = data.get("expiredCampaigns", [])
 history = data.get("bonusHistory", {})
 last_updated = data.get("lastUpdated", "15. 10. 2026")
+lastmod = datetime.strptime(last_updated, "%d. %m. %Y").date().isoformat()
 total_bonus = data.get("totalPossibleBonus", "26 200 Kč")
 
 def render_logo(b):
@@ -538,7 +540,7 @@ for b in campaigns:
 
 sitemap_xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for url, prio in sitemap_urls:
-    sitemap_xml += f"  <url><loc>{url}</loc><lastmod>2026-10-15</lastmod><priority>{prio}</priority></url>\n"
+    sitemap_xml += f"  <url><loc>{url}</loc><lastmod>{lastmod}</lastmod><priority>{prio}</priority></url>\n"
 sitemap_xml += "</urlset>\n"
 
 with open("sitemap.xml", "w", encoding="utf-8") as f:
