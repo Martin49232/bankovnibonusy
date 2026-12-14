@@ -1,6 +1,109 @@
 {
-  "lastUpdated": "6. 12. 2026",
-  "totalPossibleBonus": "22 300 Kč",
+  "lastUpdated": "14. 12. 2026",
+  "totalPossibleBonus": "21 300 Kč",
+  "offerAudit": [
+    {
+      "id": "airbank",
+      "status": "confirmed-active",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.airbank.cz/co-vas-nejvic-zajima/jak-se-stat-klientem-air-bank-na-doporuceni-pritele/",
+      "note": "Oficiální stránka stále nabízí novému klientovi 500 Kč a uvádí podmínku registrace a pěti plateb."
+    },
+    {
+      "id": "raiffeisen",
+      "status": "confirmed-active",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.rb.cz/podpora/podminky-akci/6x500-na-bezny-ucet",
+      "note": "Oficiální podmínky výslovně uvádějí platnost do 31. 12. 2026 a popisují všechny tři varianty odměny."
+    },
+    {
+      "id": "mbank",
+      "status": "confirmed-expired",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.mbank.cz/mgm/ucty-mkonto.html",
+      "additionalSourceUrl": "https://www.mbank.cz/osobni/ucty/mkonto/",
+      "note": "Oficiální stránka programu doporučení výslovně uvádí konec akce 8. 11. 2026. Aktuální produktová stránka mKonta nenabízí náhradní uvítací odměnu."
+    },
+    {
+      "id": "mbank-onboarding-october-2026",
+      "status": "confirmed-expired",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.mbank.cz/promotion/archiv/",
+      "note": "Oficiální archiv uvádí, že akce mKonto a mKonto Business s odměnou až 5 000 Kč skončila 30. 11. 2026."
+    },
+    {
+      "id": "mbank-business-november-2026",
+      "status": "confirmed-expired",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.mbank.cz/promotion/archiv/",
+      "note": "Oficiální archiv uvádí, že nabídka až 2 000 Kč k aktivnímu mKonto Business skončila 11. 12. 2026."
+    },
+    {
+      "id": "mbank-children",
+      "status": "confirmed-expired",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.mbank.cz/promotion/archiv/",
+      "note": "Oficiální archiv uvádí, že doporučení dětského účtu skončilo 8. 11. 2026."
+    },
+    {
+      "id": "mbank-business-card",
+      "status": "confirmed-active",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.mbank.cz/promotion/archiv/",
+      "note": "Oficiální archiv uvádí samostatnou odměnu z plateb podnikatelskou kartou do 31. 12. 2026. Nejde o uvítací bonus k založení účtu a podrobnosti podmínek jsme neověřili, proto není zahrnuta do součtu."
+    },
+    {
+      "id": "csas",
+      "status": "confirmed-active",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.csas.cz/cs/page/doporucte-george",
+      "note": "Oficiální stránka nabízí 1 200 Kč oběma stranám a uvádí, že účet je nutné založit do 31. 12. 2026."
+    },
+    {
+      "id": "partners",
+      "status": "confirmed-expired",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.partnersbanka.cz/chci500",
+      "note": "Oficiální stránka uvádí dobu konání akce od 1. 9. 2026 do 30. 11. 2026."
+    },
+    {
+      "id": "kb",
+      "status": "confirmed-expired",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.kb.cz/cs/obcane/bonus-az-4-000-kc-pro-nove-klienty",
+      "additionalSourceUrl": "https://www.kb.cz/cs/obcane/bonus-pro-deti-500",
+      "note": "Obě oficiální stránky výslovně uvádějí konec akcí 30. 11. 2026."
+    },
+    {
+      "id": "unicredit",
+      "status": "unverified",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.unicreditbank.cz/content/dam/cee2020-pws-cz/cz-dokumenty/kampane/Podminky-marketingove-kampane-ucty-start-open-top-s-odmenou-4000-01102026.pdf",
+      "note": "Oficiální adresa s podmínkami vrátila HTTP 403, takže podrobnosti akce nešlo nezávisle ověřit. Stávající nabídka zůstala beze změny."
+    },
+    {
+      "id": "csob",
+      "status": "unverified",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.csob.cz/ucet3000",
+      "note": "Oficiální adresa akce přesměrovala na PDF, jehož obsah v rámci kontroly nešel přečíst. Stávající nabídka zůstala beze změny."
+    },
+    {
+      "id": "moneta",
+      "status": "unverified",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.moneta.cz/ucty-a-karty/bezny-ucet",
+      "additionalSourceUrl": "https://www.moneta.cz/servis-pro-media/tiskove-zpravy/detail/moneta-vrati-novym-klientum-5-z-plateb-kartou-ziskat-mohou-az-3-000-korun",
+      "note": "Oficiální stránky MONETY vrátily HTTP 403, takže aktuální dostupnost nabídky nešlo potvrdit. Stávající nabídka zůstala beze změny."
+    },
+    {
+      "id": "airbankO2",
+      "status": "unverified",
+      "checkedAt": "14. 12. 2026",
+      "sourceUrl": "https://www.airbank.cz/produkty/odmena-za-placeni-sluzeb-od-o2/",
+      "note": "Uložená oficiální adresa vrátila 404. Samotná nedostupná stránka nepotvrzuje konec dlouhodobého programu, proto nabídka zůstala beze změny."
+    }
+  ],
   "bonusHistory": {
     "periods": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
     "series": [
@@ -136,12 +239,12 @@
       "slugBlog": "banka-mbank.html",
       "name": "mBank",
       "accountName": "mKonto  ",
-      "active": true,
+      "active": false,
       "bonusAmount": 1000,
       "bonusText": "1 000 Kč",
       "referralBonus": "Až 1 000 Kč za každého přítele + prémie 1 000 Kč za každého třetího (max. 26 000 Kč)",
       "specialBonus": "500 Kč pro děti (+ 500 Kč rodiči) / až 3 000 Kč pro OSVČ",
-      "validUntil": "31. 12. 2026",
+      "validUntil": "8. 11. 2026",
       "imageWebp": "/images/mbank.webp",
       "imagePng": "/images/mbank.png",
       "brandColor": "#008542",
@@ -181,7 +284,7 @@
       "brandColor": "#0052cc",
       "brandTextColor": "#ffffff",
       "affiliateUrl": "https://www.csas.cz/cs/osobni-finance/stante-se-klientem",
-      "termsUrl": "https://www.csas.cz/static_grg/cs/MGM/Prilohy/pravidla_marketingove_akce_doporucte_george.pdf",
+      "termsUrl": "https://www.csas.cz/cs/page/doporucte-george",
       "referralTermsUrl": "https://www.csas.cz/cs/page/deti",
       "shortDescription": "Založte si účet v aplikaci George přes zvací odkaz, zaplaťte alespoň 4krát měsíčně kartou po dobu 3 měsíců a získáte 1 200 Kč (3× 400 Kč).",
       "requirements": [
@@ -409,56 +512,56 @@
       "slug": "jak-ziskat-bonus.html",
       "category": "Strategie a návody",
       "readingTime": "6 min čtení",
-      "title": "Jak získat bankovní bonusy na maximum (až 26 200 Kč) – Kompletní strategie",
-      "metaDescription": "Podrobný návod, jak v roce 2026 zkombinovat založení účtů u českých bank, snadno splnit podmínky obratu i plateb kartou a získat až 26 200 Kč.",
+      "title": "Jak získat bankovní bonusy na maximum – Kompletní strategie",
+      "metaDescription": "Podrobný návod, jak v roce 2026 zkombinovat založení účtů u českých bank a snadno splnit podmínky obratu i plateb kartou.",
       "perex": "České banky bojují o nové klienty vysokými odměnami. Podívejte se na osvědčený postup, jak legálně zkombinovat více účtů současně bez poplatků.",
       "keyTakeaways": [
         "Začněte u bank s nízkým počtem požadovaných plateb kartou: Air Bank (500 Kč za 5 plateb), Raiffeisenbank (až 6 000 Kč za 10 plateb měsíčně) a Česká spořitelna (1 200 Kč za 4 platby měsíčně).",
         "Všechny uváděné běžné účty mají založení i vedení za 0 Kč měsíčně.",
         "Podmínku měsíčního příjmu (15 000 Kč u KB a ČSOB) splníte i přeposláním peněz z vlastního účtu u jiné banky."
       ],
-      "content": "<h2>Proč banky vyplácejí tisíce korun za založení účtu</h2><p>Získat nového klienta stojí banku v marketingových kampaních tisíce korun. Místo utrácení za reklamu proto české banky vyplácejí <strong>odměnu za založení účtu přímo novému klientovi</strong>. Díky BankID si navíc účet otevřete z mobilu za 5 minut.</p><h2>Doporučené pořadí: Kde začít</h2><ol><li><strong><a href='/banky/airbank.html'>Air Bank (500 Kč)</a>:</strong> Stačí se registrovat přes zvací odkaz a 5krát zaplatit kartou do konce následujícího měsíce.</li><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank (až 6 000 Kč nebo 3 000 Kč)</a>:</strong> Nejvyšší bonus na trhu za 10 plateb kartou měsíčně po dobu 6 až 12 měsíců bez nutnosti posílat výplatu.</li><li><strong><a href='/banky/csas.html'>Česká spořitelna (1 200 Kč)</a>:</strong> Založení v aplikaci George přes zvací odkaz a 4 platby kartou měsíčně po dobu 3 měsíců (3× 400 Kč).</li><li><strong><a href='/banky/mbank.html'>mBank (1 000 Kč)</a>:</strong> Za každou z prvních 10 plateb mobilem či hodinkami do 60 dnů dostanete 100 Kč.</li></ol>"
+      "content": "<h2>Proč banky vyplácejí tisíce korun za založení účtu</h2><p>Získat nového klienta stojí banku v marketingových kampaních tisíce korun. Místo utrácení za reklamu proto české banky vyplácejí <strong>odměnu za založení účtu přímo novému klientovi</strong>. Díky BankID si navíc účet otevřete z mobilu za 5 minut.</p><h2>Doporučené pořadí: Kde začít</h2><ol><li><strong><a href='/banky/airbank.html'>Air Bank (500 Kč)</a>:</strong> Stačí se registrovat přes zvací odkaz a 5krát zaplatit kartou do konce následujícího měsíce.</li><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank (až 6 000 Kč nebo 3 000 Kč)</a>:</strong> Nejvyšší bonus na trhu za 10 plateb kartou měsíčně po dobu 6 až 12 měsíců bez nutnosti posílat výplatu.</li><li><strong><a href='/banky/csas.html'>Česká spořitelna (1 200 Kč)</a>:</strong> Založení v aplikaci George přes zvací odkaz a 4 platby kartou měsíčně po dobu 3 měsíců (3× 400 Kč).</li></ol><p>mBank na své oficiální stránce uvádí, že obecná akce doporučení mKonta skončila 8. 11. 2026; novou uvítací odměnu pro nové klienty jsme nenašli.</p>"
     },
     {
       "slug": "bankovni-bonusy-za-doporuceni-mgm.html",
       "category": "Doporučující programy",
       "readingTime": "5 min čtení",
-      "title": "Bonusy za doporučení účtu: Jak získat až 35 000 Kč pozváním přátel",
-      "metaDescription": "Srovnání programů doporučení (Member-Get-Member) u českých bank. Zjistěte, kolik zaplatí Air Bank, Raiffeisenbank, Česká spořitelna a mBank za přivedení známého.",
+      "title": "Bonusy za doporučení účtu: Přehled programů českých bank",
+      "metaDescription": "Srovnání programů doporučení (Member-Get-Member) u českých bank. Zjistěte, jaké odměny nabízejí Air Bank, Raiffeisenbank a Česká spořitelna.",
       "perex": "Založením vlastního účtu odměny nekončí. Jakmile máte účet otevřený, můžete sdílet svůj zvací odkaz v rodině a získat další tisíce korun.",
       "keyTakeaways": [
         "Raiffeisenbank vyplácí 1 000 Kč za doporučení osobního účtu a 2 000 Kč za podnikatelský účet (po 3 platbách kartou nového klienta).",
         "Česká spořitelna (Doporučte George) dává 1 200 Kč (3× 400 Kč) oběma stranám při 4 platbách kartou měsíčně.",
-        "mBank umožňuje získat až 26 000 Kč při doporučení 20 přátel."
+        "mBank uvádí, že její obecná akce doporučení mKonta skončila 8. 11. 2026."
       ],
-      "content": "<h2>Jak fungují programy Member-Get-Member (MGM)</h2><p>Programy doporučení přinášejí odměnu jak novému klientovi, tak tomu, kdo mu zvací odkaz poslal. U některých bank (např. Air Bank, mBank nebo Česká spořitelna) nový klient bez zvacího odkazu nebo promo kódu žádný bonus nezíská.</p><h2>Přehled bankovních programů doporučení v ČR</h2><ul><li><strong><a href='/banky/airbank.html'>Air Bank</a>:</strong> Přes zvací odkaz získá nový klient 500 Kč za 5 plateb kartou. Pozvat můžete až 10 přátel.</li><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank (Doporučte nás)</a>:</strong> Za každého nového klienta s osobním účtem, který provede 3 platby kartou, dostanete 1 000 Kč, za podnikatele (OSVČ) 2 000 Kč. Nový klient zároveň dostane svůj uvítací bonus až 6 000 Kč.</li><li><strong><a href='/banky/csas.html'>Česká spořitelna (Doporučte George)</a>:</strong> 1 200 Kč (3× 400 Kč) pro vás a 1 200 Kč pro vašeho známého za 4 platby kartou měsíčně po dobu 3 měsíců.</li><li><strong><a href='/banky/mbank.html'>mBank (Doporučte mBank)</a>:</strong> Až 1 000 Kč (10× 100 Kč za platby mobilem do 60 dnů) za každého přítele + prémie 1 000 Kč za každého třetího doporučeného.</li></ul>"
+      "content": "<h2>Jak fungují programy Member-Get-Member (MGM)</h2><p>Programy doporučení přinášejí odměnu jak novému klientovi, tak tomu, kdo mu zvací odkaz poslal. U některých bank (např. Air Bank nebo Česká spořitelna) nový klient bez zvacího odkazu nebo promo kódu žádný bonus nezíská.</p><h2>Přehled bankovních programů doporučení v ČR</h2><ul><li><strong><a href='/banky/airbank.html'>Air Bank</a>:</strong> Přes zvací odkaz získá nový klient 500 Kč za 5 plateb kartou. Pozvat můžete až 10 přátel.</li><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank (Doporučte nás)</a>:</strong> Za každého nového klienta s osobním účtem, který provede 3 platby kartou, dostanete 1 000 Kč, za podnikatele (OSVČ) 2 000 Kč. Nový klient zároveň dostane svůj uvítací bonus až 6 000 Kč.</li><li><strong><a href='/banky/csas.html'>Česká spořitelna (Doporučte George)</a>:</strong> 1 200 Kč (3× 400 Kč) pro vás a 1 200 Kč pro vašeho známého za 4 platby kartou měsíčně po dobu 3 měsíců.</li></ul><p>Oficiální stránka mBank uvádí, že její obecná akce doporučení mKonta skončila 8. 11. 2026. Samostatnou aktuální náhradu pro nové klienty se nepodařilo ověřit.</p>"
     },
     {
       "slug": "detske-a-studentske-ucty-s-bonusem.html",
       "category": "Pro děti a studenty",
       "readingTime": "5 min čtení",
       "title": "Dětské a studentské účty s bonusem: Srovnání podmínek a odměn",
-      "metaDescription": "Velké srovnání dětských a studentských účtů s finančním bonusem. Raiffeisenbank (900 Kč), Česká spořitelna (500 Kč), mBank (500 Kč) a UniCredit (2 200 Kč).",
+      "metaDescription": "Srovnání dětských a studentských účtů s odměnami: Raiffeisenbank (900 Kč), Česká spořitelna (500 Kč) a UniCredit (až 2 200 Kč).",
       "perex": "Založení účtu pro dítě nebo studenta přináší dvojí výhodu: děti se naučí hospodařit s penězi v mobilní aplikaci a banky jim na start připíší stovky až tisíce korun.",
       "keyTakeaways": [
         "Raiffeisenbank dává dětem a studentům (8–17 let) 900 Kč (3× 300 Kč) za 3 platby kartou měsíčně po dobu 3 měsíců.",
-        "Česká spořitelna vyplácí dětem 500 Kč (5× 100 Kč za 3 platby kartou měsíčně) a mBank 500 Kč za vklad min. 100 Kč.",
+        "Česká spořitelna vyplácí dětem 500 Kč (5× 100 Kč za 3 platby kartou měsíčně); mBank dětskou akci ukončila 8. 11. 2026.",
         "Studenti od 15 let dosáhnou na bonus až 3 000 Kč u MONETY nebo až 2 200 Kč u UniCredit Bank."
       ],
-      "content": "<h2>Dětské účty do 15 let</h2><p>Rodiče mohou dnes dětský účet založit plně online ze svého mobilního bankovnictví:</p><ul><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank – 900 Kč</a>:</strong> Pro děti od 8 do 17 let za 3 platby kartou měsíčně po dobu 3 měsíců (3× 300 Kč).</li><li><strong><a href='/banky/csas.html'>Česká spořitelna – 500 Kč</a>:</strong> Děti od 8 do 17 let získají 5× 100 Kč za alespoň 3 platby kartou měsíčně po dobu 5 měsíců.</li><li><strong><a href='/banky/mbank.html'>mBank – 500 Kč pro dítě</a>:</strong> Při založení mKonta pro děti s promo kódem rodiče a zaslání min. 100 Kč na účet do konce následujícího měsíce.</li></ul><p>Akce Komerční banky s bonusem 500 Kč pro děti skončila 30. 11. 2026; novou nabídku se nepodařilo ověřit.</p>"
+      "content": "<h2>Dětské účty do 15 let</h2><p>Rodiče mohou dnes dětský účet založit plně online ze svého mobilního bankovnictví:</p><ul><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank – 900 Kč</a>:</strong> Pro děti od 8 do 17 let za 3 platby kartou měsíčně po dobu 3 měsíců (3× 300 Kč).</li><li><strong><a href='/banky/csas.html'>Česká spořitelna – 500 Kč</a>:</strong> Děti od 8 do 17 let získají 5× 100 Kč za alespoň 3 platby kartou měsíčně po dobu 5 měsíců.</li></ul><p>Oficiální archiv mBank uvádí, že akce doporučení dětského účtu skončila 8. 11. 2026; náhradní nabídku jsme neověřili. <a href='https://www.mbank.cz/promotion/archiv/'>Oficiální archiv kampaní mBank</a>.</p><p>Akce Komerční banky s bonusem 500 Kč pro děti skončila 30. 11. 2026; novou nabídku se nepodařilo ověřit.</p>"
     },
     {
       "slug": "podnikatelske-ucty-s-bonusem-osvc.html",
       "category": "Pro OSVČ a firmy",
       "readingTime": "4 min čtení",
-      "title": "Podnikatelský účet zdarma a s bonusem až 5 000 Kč (Srovnání pro OSVČ)",
-      "metaDescription": "Hledáte bezplatný podnikatelský účet pro OSVČ nebo s.r.o. s uvítacím bonusem? Porovnali jsme akce Raiffeisenbank, mBank Business a Komerční banky.",
+      "title": "Podnikatelský účet zdarma a s bonusem: Srovnání pro OSVČ",
+      "metaDescription": "Hledáte bezplatný podnikatelský účet pro OSVČ nebo s.r.o.? Porovnali jsme nabídky Raiffeisenbank, mBank Business a Komerční banky.",
       "perex": "Oddělení firemních a osobních financí zpřehlední daňovou evidenci a u vybraných bank přinese i uvítací bonus.",
       "keyTakeaways": [
         "Raiffeisenbank nabízí bezplatný Chytrý účet pro podnikatele a vyplácí doporučiteli 2 000 Kč po 3 platbách kartou nového OSVČ klienta.",
-        "mBank nabízí k bezplatnému účtu mKonto Business bonus až 2 000 Kč (2× 1 000 Kč za příchozí platbu a 5 plateb kartou měsíčně)."
+        "Akce mBank až 2 000 Kč k aktivnímu mKonto Business skončila 11. 12. 2026; samostatná odměna z plateb podnikatelskou kartou je podle oficiálního archivu uváděna do 31. 12. 2026."
       ],
-      "content": "<h2>Které banky dávají bonus k podnikatelskému účtu</h2><ul><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank (Chytrý účet pro podnikatele)</a>:</strong> Vedení účtu je zdarma bez podmínek. Při založení přes program doporučení a provedení 3 plateb kartou získá doporučující <strong>2 000 Kč</strong>.</li><li><strong><a href='/banky/mbank.html'>mBank (mKonto Business)</a>:</strong> S promo kódem <code>BONUS</code> získáte až 2 000 Kč (1 000 Kč měsíčně po dobu 2 měsíců za příchozí platbu a platby kartou).</li></ul>"
+      "content": "<h2>Které banky dávají bonus k podnikatelskému účtu</h2><ul><li><strong><a href='/banky/raiffeisen.html'>Raiffeisenbank (Chytrý účet pro podnikatele)</a>:</strong> Vedení účtu je zdarma bez podmínek. Při založení přes program doporučení a provedení 3 plateb kartou získá doporučující <strong>2 000 Kč</strong>.</li><li><strong><a href='https://www.mbank.cz/firemni/ucty/mkonto-business/'>mBank (mKonto Business)</a>:</strong> Oficiální archiv uvádí, že kampaň s odměnou až 2 000 Kč skončila 11. 12. 2026. Samostatnou odměnu z plateb podnikatelskou kartou uvádí do 31. 12. 2026, její podrobné podmínky jsme však neověřili. <a href='https://www.mbank.cz/promotion/archiv/'>Oficiální archiv kampaní mBank</a>.</li></ul>"
     },
     {
       "slug": "jak-splnit-podminky-obratu-a-plateb-kartou.html",
@@ -548,7 +651,7 @@
     },
     {
       "question": "Je založení a vedení účtu s bonusem skutečně zdarma?",
-      "answer": "Ano. Všechny běžné účty zařazené v našem přehledu (Air Bank Malý tarif, Raiffeisenbank Chytrý účet, Česká spořitelna, mBank mKonto, UniCredit START, ČSOB Plus Konto i MONETA Tom Plus) mají online založení i vedení účtu bez poplatků."
+      "answer": "Ano. Všechny aktuální nabídky v našem přehledu (Air Bank Malý tarif, Raiffeisenbank Chytrý účet, Česká spořitelna, UniCredit START, ČSOB Plus Konto i MONETA Tom Plus) mají online založení i vedení účtu bez poplatků."
     },
     {
       "question": "Mohu si založit účet u více bank současně?",
@@ -556,30 +659,72 @@
     },
     {
       "question": "Musím si na nový účet převádět výplatu od zaměstnavatele?",
-      "answer": "Nemusíte. Většina bank (Air Bank, Raiffeisenbank, Česká spořitelna, mBank, UniCredit, MONETA) vyžaduje pouze platby kartou. U ČSOB stačí pro splnění příchozího obratu 15 000 Kč měsíčně poslat peníze z vašeho stávajícího účtu u jiné banky."
+      "answer": "Nemusíte. Většina aktuálních akcí (Air Bank, Raiffeisenbank, Česká spořitelna, UniCredit a MONETA) vyžaduje pouze platby kartou. U ČSOB stačí pro splnění příchozího obratu 15 000 Kč měsíčně poslat peníze z vašeho stávajícího účtu u jiné banky."
     }
   ],
   "expiredCampaigns": [
+    {
+      "bank": "mBank",
+      "name": "mBank – Odměna až 2 000 Kč k aktivnímu mKonto Business",
+      "bonusText": "Až 2 000 Kč",
+      "ended": "11. 12. 2026",
+      "note": "Oficiální archiv mBank uvádí dobu konání od 19. 10. 2026 do 11. 12. 2026.",
+      "sourceUrl": "https://www.mbank.cz/promotion/archiv/",
+      "checkedAt": "14. 12. 2026"
+    },
     {
       "bank": "Partners Banka",
       "name": "Partners Banka – Chci500 s kódem CHCI500",
       "bonusText": "500 Kč",
       "ended": "30. 11. 2026",
-      "note": "Nový klient získal 500 Kč za založení hlavního účtu v aplikaci a zadání kódu CHCI500. Oficiální stránka potvrzuje konec akce; novou nabídku pro nové klienty se nepodařilo ověřit."
+      "note": "Nový klient získal 500 Kč za založení hlavního účtu v aplikaci a zadání kódu CHCI500.",
+      "sourceUrl": "https://www.partnersbanka.cz/chci500",
+      "checkedAt": "14. 12. 2026"
     },
     {
       "bank": "Komerční banka",
       "name": "Komerční banka – Bonus až 4 000 Kč k účtu Start v KB+",
       "bonusText": "Až 4 000 Kč",
       "ended": "30. 11. 2026",
-      "note": "Kombinace odměn za platby kartou, příchozí obrat a převod účtu. Oficiální stránka potvrzuje konec akce; novou nabídku pro nové klienty se nepodařilo ověřit."
+      "note": "Kombinace odměn za platby kartou, příchozí obrat a převod účtu.",
+      "sourceUrl": "https://www.kb.cz/cs/obcane/bonus-az-4-000-kc-pro-nove-klienty",
+      "checkedAt": "14. 12. 2026"
     },
     {
       "bank": "Komerční banka",
       "name": "Komerční banka – Bonus 500 Kč za založení účtu pro dítě",
       "bonusText": "500 Kč",
       "ended": "30. 11. 2026",
-      "note": "Odměna pro nové klienty do 18 let při sjednání dětského běžného nebo spořicího účtu. Oficiální stránka potvrzuje konec akce."
+      "note": "Odměna pro nové klienty do 18 let při sjednání dětského běžného nebo spořicího účtu.",
+      "sourceUrl": "https://www.kb.cz/cs/obcane/bonus-pro-deti-500",
+      "checkedAt": "14. 12. 2026"
+    },
+    {
+      "bank": "mBank",
+      "name": "mBank – Odměna až 5 000 Kč k mKontu a mKonto Business",
+      "bonusText": "Až 5 000 Kč",
+      "ended": "30. 11. 2026",
+      "note": "Oficiální archiv mBank uvádí dobu konání od 5. 10. 2026 do 30. 11. 2026.",
+      "sourceUrl": "https://www.mbank.cz/promotion/archiv/",
+      "checkedAt": "14. 12. 2026"
+    },
+    {
+      "bank": "mBank",
+      "name": "mBank – Bonus 1 000 Kč za 10 plateb mobilem nebo hodinkami",
+      "bonusText": "1 000 Kč",
+      "ended": "8. 11. 2026",
+      "note": "Nový klient získával 100 Kč za každou z 10 plateb mobilem, hodinkami, prstenem nebo náramkem. Oficiální stránka mBank potvrzuje konec obecné akce doporučení mKonta; k 14. 12. 2026 nebyla na oficiální stránce účtu nalezena náhradní uvítací odměna.",
+      "sourceUrl": "https://www.mbank.cz/mgm/ucty-mkonto.html",
+      "checkedAt": "14. 12. 2026"
+    },
+    {
+      "bank": "mBank",
+      "name": "mBank – Doporučte dětský účet",
+      "bonusText": "500 Kč",
+      "ended": "8. 11. 2026",
+      "note": "Odměna pro rodiče i dítě za doporučení dětského účtu. Oficiální archiv mBank potvrzuje konec této samostatné dětské akce.",
+      "sourceUrl": "https://www.mbank.cz/promotion/archiv/",
+      "checkedAt": "14. 12. 2026"
     },
     {
       "bank": "mBank",

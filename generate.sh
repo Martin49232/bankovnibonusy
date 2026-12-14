@@ -318,7 +318,7 @@ index_body = f'''
 with open("index.html", "w", encoding="utf-8") as f:
     f.write(wrap_layout(
         f"Bankovní Bonusy 2026 | Srovnání odměn za založení účtu (až {total_bonus})",
-        "Přehledné srovnání bankovních bonusů za založení běžného účtu v ČR. Získejte odměnu u Air Bank, Raiffeisenbank, České spořitelny, mBank, KB či ČSOB.",
+        "Přehledné srovnání bankovních bonusů za založení běžného účtu v ČR. Porovnejte aktuální nabídky českých bank a podmínky pro jejich získání.",
         "/", "home", index_body, faq_schema
     ))
 
@@ -415,7 +415,7 @@ for g in guides:
       "headline": g["title"],
       "description": g["metaDescription"],
       "datePublished": "2026-10-15",
-      "dateModified": "2026-10-15",
+      "dateModified": lastmod,
       "author": {"@type": "Organization", "name": "BankovníBonusy.cz"}
     }, ensure_ascii=False)
 
@@ -492,16 +492,22 @@ with open("blog/index.html", "w", encoding="utf-8") as f:
     ))
 
 # 5. Generování /expirovane-kampane.html
-exp_items = "".join([f'''<div class="expired-item">
+def render_expired_item(e):
+    source_html = ""
+    if e.get("sourceUrl") and e.get("checkedAt"):
+        source_html = f'\n    <p style="font-size:0.88rem;margin-top:8px;"><a href="{e["sourceUrl"]}" target="_blank" rel="noopener">Oficiální zdroj</a> · ověřeno {e["checkedAt"]}</p>'
+    return f'''<div class="expired-item">
   <div>
     <h3 style="font-size:1.15rem;color:#0f2942;margin-bottom:4px;">{e["name"]}</h3>
-    <p style="color:#4b5563;font-size:0.98rem;">{e["note"]}</p>
+    <p style="color:#4b5563;font-size:0.98rem;">{e["note"]}</p>{source_html}
   </div>
   <div style="text-align:right;min-width:160px;">
     <strong style="font-size:1.2rem;color:#6b7280;">{e["bonusText"]}</strong><br>
     <span style="color:#6b7280;font-size:0.88rem;">Ukončeno: {e["ended"]}</span>
   </div>
-</div>''' for e in expired])
+</div>'''
+
+exp_items = "".join(render_expired_item(e) for e in expired)
 
 exp_body = f'''
 <nav class="breadcrumbs"><a href="/">Domů</a> / <span>Archiv ukončených akcí</span></nav>
